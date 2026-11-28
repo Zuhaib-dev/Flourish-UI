@@ -58,7 +58,9 @@ An editorial loading sequence that unfolds seven photographs through a fan, rota
 ### 📆 [Tear-Off Calendar](./tear-off-calendar)
 A paper-style monthly calendar with a draggable tear-off sheet, month navigation, date zoom, and color-coded handwritten sticky notes. It remains a standalone project for now; its Flourish UI catalog page is not included yet.
 
-The preview image is pending. When ready, save it as `tear-off-calendar/public/Preview.png`.
+<div align="center">
+  <img src="./tear-off-calendar/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Tear-Off Calendar preview showing a paper month grid with three pinned notes beside the red date panel" />
+</div>
 
 [📁 Source and setup](./tear-off-calendar)
 
