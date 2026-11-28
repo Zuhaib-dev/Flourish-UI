@@ -53,6 +53,17 @@ An editorial loading sequence that unfolds seven photographs through a fan, rota
 
 ---
 
+## 🧪 Standalone component in progress
+
+### 📆 [Tear-Off Calendar](./tear-off-calendar)
+A paper-style monthly calendar with a draggable tear-off sheet, month navigation, date zoom, and color-coded handwritten sticky notes. It remains a standalone project for now; its Flourish UI catalog page is not included yet.
+
+The preview image is pending. When ready, save it as `tear-off-calendar/public/Preview.png`.
+
+[📁 Source and setup](./tear-off-calendar)
+
+---
+
 <details>
   <summary><b>📚 Quick Component Directory (All 56 Components)</b> — <i>Click to expand</i></summary>
   <br />
