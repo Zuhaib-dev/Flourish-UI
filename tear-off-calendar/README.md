@@ -56,7 +56,7 @@ The calendar defaults to the current month and Sunday-first weeks. Drag a sheet 
 
 ## SEO and metadata
 
-The standalone app defines a title, description, keywords, canonical path, Open Graph and X card metadata, and `SoftwareSourceCode` JSON-LD. The preview image path is configured for `public/Preview.png` and will resolve after the image is added. The website catalog page remains pending by design.
+The standalone app defines a title, description, keywords, canonical path, Open Graph and X card metadata, and `SoftwareSourceCode` JSON-LD. The social cards use the preview image at `public/Preview.png`. The website catalog page remains pending by design.
 
 ## Dependencies and assets
 
