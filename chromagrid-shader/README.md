@@ -55,3 +55,7 @@ Give the parent a position and an explicit height; the canvas fills that box. Th
 ## SEO and metadata
 
 The standalone app defines a title, description, keywords, canonical path, Open Graph and X card metadata, and `SoftwareSourceCode` JSON-LD. Social cards are configured for `public/Preview.png`; the website catalog page remains pending by design.
+
+## Source attribution and license
+
+This shader is based on the “Dot Grid” output from the 21st.dev Shader Builder and Paper Shaders' [Dot Grid](https://shaders.paper.design/dot-grid), identified by the supplied source as Apache-2.0. This version adds reduced-motion handling, a canvas fallback, and resource cleanup. See [`NOTICE.md`](./NOTICE.md) and the included [`LICENSE-APACHE-2.0.txt`](./LICENSE-APACHE-2.0.txt).

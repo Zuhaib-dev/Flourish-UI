@@ -1,11 +1,12 @@
 "use client"
 
-// Chromagrid Shader — based on the 21st.dev Shader Builder's
-// ("Dot Grid") output. Zero dependencies: one WebGL canvas that fills its
-// parent. Drop it behind your content with
-// <div className="relative"><ShaderBackground className="absolute inset-0" />…
-// Adapted from Paper Shaders: https://shaders.paper.design/dot-grid
-// Paper Shaders is licensed under Apache-2.0.
+// Chromagrid Shader — modified from the 21st.dev Shader Builder's
+// ("Dot Grid") output, based on Paper Shaders' Dot Grid. Changes include
+// reduced-motion handling, a canvas fallback, and resource cleanup. The
+// upstream shader is licensed under Apache-2.0; see NOTICE.md and the
+// accompanying license text. Zero dependencies: one WebGL canvas that fills
+// its parent. Drop it behind your content with
+// <div className="relative"><ChromagridShader className="absolute inset-0" />…
 
 
 import { useEffect, useRef } from "react"
