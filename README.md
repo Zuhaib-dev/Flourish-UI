@@ -58,7 +58,9 @@ An editorial loading sequence that unfolds seven photographs through a fan, rota
 ### ✳️ [Chromagrid Shader](./chromagrid-shader)
 An animated WebGL dot-grid background with a cyan palette, perceptual color blending, and a reduced-motion rest state. It remains a standalone project; its Flourish UI catalog page is not included yet.
 
-The preview image is pending. When ready, save it as `chromagrid-shader/public/Preview.png`.
+<div align="center">
+  <img src="./chromagrid-shader/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Chromagrid Shader preview showing a cyan dot grid over a deep teal shader background" />
+</div>
 
 [📁 Source and setup](./chromagrid-shader)
 
