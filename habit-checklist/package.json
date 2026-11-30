@@ -1,5 +1,5 @@
 {
-  "name": "daymark-habit-checklist",
+  "name": "habit-checklist",
   "version": "0.1.0",
   "private": true,
   "description": "A React habit checklist with daily goals, progress, and completion feedback.",
@@ -40,5 +40,5 @@
     "tailwindcss": "^4",
     "typescript": "^5"
   },
-  "homepage": "https://flourish-ui.vercel.app/components/daymark-habit-checklist"
+  "homepage": "https://flourish-ui.vercel.app/components/habit-checklist"
 }

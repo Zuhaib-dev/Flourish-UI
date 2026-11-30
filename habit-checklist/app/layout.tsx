@@ -1,18 +1,18 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const title = "Daymark Habit Checklist React Component | Flourish UI";
+const title = "Habit Checklist React Component | Flourish UI";
 const description = "A React habit checklist with completion sorting, counted goals, daily progress, streak feedback, and a reduced-motion-aware celebration.";
-const canonicalPath = "/components/daymark-habit-checklist";
-const previewImage = "https://raw.githubusercontent.com/Zuhaib-dev/Flourish-UI/main/daymark-habit-checklist/public/Preview.png";
-const repository = "https://github.com/Zuhaib-dev/Flourish-UI/tree/main/daymark-habit-checklist";
+const canonicalPath = "/components/habit-checklist";
+const previewImage = "https://raw.githubusercontent.com/Zuhaib-dev/Flourish-UI/main/habit-checklist/public/Preview.png";
+const repository = "https://github.com/Zuhaib-dev/Flourish-UI/tree/main/habit-checklist";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://flourish-ui.vercel.app"),
   title,
   description,
   keywords: [
-    "Daymark Habit Checklist",
+    "Habit Checklist",
     "React habit checklist",
     "daily habit tracker component",
     "habit progress list",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     siteName: "Flourish UI",
     locale: "en_US",
     type: "website",
-    images: [{ url: previewImage, alt: "Daymark Habit Checklist showing daily habits, progress, and a counted water goal" }],
+    images: [{ url: previewImage, alt: "Habit Checklist showing daily habits, progress, and a counted water goal" }],
   },
   twitter: { card: "summary_large_image", title, description, creator: "@xuhaib_x9", images: [previewImage] },
   robots: {
@@ -46,7 +46,7 @@ export const viewport: Viewport = { themeColor: "#f4f3f0", colorScheme: "light" 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "SoftwareSourceCode",
-  name: "Daymark Habit Checklist",
+  name: "Habit Checklist",
   description,
   programmingLanguage: "TypeScript",
   codeRepository: repository,

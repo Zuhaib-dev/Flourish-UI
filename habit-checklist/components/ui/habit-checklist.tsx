@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, type ComponentType } from "react";
-import { AnimatePresence, LayoutGroup, MotionConfig, motion, useReducedMotion } from "framer-motion";
+import { useMemo, useRef, useState, type ComponentType } from "react";
+import { AnimatePresence, LayoutGroup, motion } from "framer-motion";
 import { BookOpen, CalendarCheck, GlassWater, Minus, PersonStanding, Plus, Sun } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -128,23 +128,15 @@ export interface HabitChecklistProps {
 
 export function HabitChecklist({
   title = "Today",
-  dateLabel,
+  dateLabel = new Date().toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" }),
   habits: initialHabits = DEFAULT_HABITS,
   streak: initialStreak = 12,
   className,
 }: HabitChecklistProps) {
   const [habits, setHabits] = useState(initialHabits);
-  const [resolvedDateLabel, setResolvedDateLabel] = useState(dateLabel ?? "Today");
   const [doneOrder, setDoneOrder] = useState<string[]>(() => initialHabits.filter((h) => h.done).map((h) => h.id));
   const [burst, setBurst] = useState(0);
   const celebrated = useRef(initialHabits.every((h) => h.done));
-  const prefersReducedMotion = useReducedMotion();
-
-  useEffect(() => {
-    setResolvedDateLabel(
-      dateLabel ?? new Date().toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" }),
-    );
-  }, [dateLabel]);
 
   const doneCount = habits.filter((h) => h.done).length;
   const allDone = doneCount === habits.length && habits.length > 0;
@@ -164,7 +156,7 @@ export function HabitChecklist({
       return [...kept, ...added];
     });
     const nowAll = next.every((h) => h.done);
-    if (nowAll && !celebrated.current && !prefersReducedMotion) setBurst((b) => b + 1);
+    if (nowAll && !celebrated.current) setBurst((b) => b + 1);
     celebrated.current = nowAll;
   };
 
@@ -188,17 +180,16 @@ export function HabitChecklist({
     );
 
   return (
-    <MotionConfig reducedMotion="user">
-      <div
-        className={cn(
-          "relative w-full max-w-sm rounded-3xl border border-zinc-200/80 bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_12px_32px_-12px_rgba(0,0,0,0.12)]",
-          "dark:border-zinc-800 dark:bg-zinc-900 dark:shadow-black/40",
-          className,
-        )}
-      >
+    <div
+      className={cn(
+        "relative w-full max-w-sm rounded-3xl border border-zinc-200/80 bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_12px_32px_-12px_rgba(0,0,0,0.12)]",
+        "dark:border-zinc-800 dark:bg-zinc-900 dark:shadow-black/40",
+        className,
+      )}
+    >
       <div className="flex items-end justify-between">
         <div>
-          <p className="text-[11px] font-medium uppercase tracking-wider text-zinc-400 dark:text-zinc-500">{resolvedDateLabel}</p>
+          <p className="text-[11px] font-medium uppercase tracking-wider text-zinc-400 dark:text-zinc-500">{dateLabel}</p>
           <h3 className="mt-0.5 text-xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">{title}</h3>
         </div>
         <div className="relative">
@@ -220,7 +211,7 @@ export function HabitChecklist({
         </div>
       </div>
 
-      <div className="mt-4 rounded-2xl bg-zinc-50 p-3 dark:bg-zinc-800/50" aria-live="polite">
+      <div className="mt-4 rounded-2xl bg-zinc-50 p-3 dark:bg-zinc-800/50">
         <div className="flex items-center justify-between text-xs">
           <span className="text-zinc-500 dark:text-zinc-400">
             <span className="font-semibold tabular-nums text-zinc-900 dark:text-zinc-100">{doneCount}</span> of {habits.length} habits
@@ -356,8 +347,7 @@ export function HabitChecklist({
           })}
         </ul>
       </LayoutGroup>
-      </div>
-    </MotionConfig>
+    </div>
   );
 }
 

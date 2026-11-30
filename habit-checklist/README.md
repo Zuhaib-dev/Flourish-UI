@@ -1,12 +1,12 @@
-# Daymark Habit Checklist
+# Habit Checklist
 
-**SEO title:** Daymark Habit Checklist React Component | Flourish UI  
+**SEO title:** Habit Checklist React Component | Flourish UI  
 **Description:** A React habit checklist with completion sorting, counted goals, daily progress, streak feedback, and a reduced-motion-aware celebration.  
-**Keywords:** Daymark Habit Checklist, React habit checklist, daily habit tracker component, habit progress list, counted habit goals.
+**Keywords:** Habit Checklist, React habit checklist, daily habit tracker component, habit progress list, counted habit goals.
 
-A daily routine card that keeps unfinished items near the top, tracks count-based goals, and celebrates a complete checklist. The included demo gives the component a small routine to try; the reusable component accepts an initial habit list.
+A daily habit checklist with completion sorting, count-based goals, progress, and streak feedback.
 
-This is a standalone component project. Its prepared canonical URL is `/components/daymark-habit-checklist`; the website catalog entry and route are intentionally not added yet.
+This is a standalone component project. Its prepared canonical URL is `/components/habit-checklist`; the website catalog entry and route are intentionally not added yet.
 
 ## Preview
 
