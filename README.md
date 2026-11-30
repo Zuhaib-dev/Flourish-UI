@@ -58,7 +58,9 @@ An editorial loading sequence that unfolds seven photographs through a fan, rota
 ### ✨ [Habit Checklist](./habit-checklist)
 A daily habit checklist with completion sorting, counted goals, progress, and streak feedback. It remains standalone; the Flourish UI catalog page is not included yet.
 
-The preview image is pending. When ready, save it as `habit-checklist/public/Preview.png`.
+<div align="center">
+  <img src="./habit-checklist/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Habit Checklist preview showing a dark daily habit tracker with progress, streak, and counted water goal" />
+</div>
 
 [📁 Source and setup](./habit-checklist)
 

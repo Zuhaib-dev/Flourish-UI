@@ -10,7 +10,9 @@ This is a standalone component project. Its prepared canonical URL is `/componen
 
 ## Preview
 
-The preview image is pending. Save it as `public/Preview.png` when ready; the app metadata is configured to use that path for social cards.
+<div align="center">
+  <img src="./public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Habit Checklist preview showing a dark daily habit tracker with progress, streak, and counted water goal" />
+</div>
 
 ## Quick start
 
@@ -60,4 +62,4 @@ export function DailyRoutine() {
 
 ## SEO and metadata
 
-The standalone app defines a title, description, keywords, canonical path, Open Graph and X card metadata, and `SoftwareSourceCode` JSON-LD. Social cards are configured for `public/Preview.png`; the website catalog page remains pending by design.
+The standalone app defines a title, description, keywords, canonical path, Open Graph and X card metadata, and `SoftwareSourceCode` JSON-LD. Social cards use `public/image.png`; the website catalog page remains pending by design.
