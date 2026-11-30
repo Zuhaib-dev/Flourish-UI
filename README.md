@@ -55,6 +55,15 @@ An editorial loading sequence that unfolds seven photographs through a fan, rota
 
 ## 🧪 Standalone components in progress
 
+### ✨ [Daymark Habit Checklist](./daymark-habit-checklist)
+A daily routine card with completion sorting, counted goals, progress tracking, and a reduced-motion-aware completion celebration. It remains standalone; the Flourish UI catalog page is not included yet.
+
+The preview image is pending. When ready, save it as `daymark-habit-checklist/public/Preview.png`.
+
+[📁 Source and setup](./daymark-habit-checklist)
+
+---
+
 ### ✳️ [Chromagrid Shader](./chromagrid-shader)
 An animated WebGL dot-grid background with a cyan palette, perceptual color blending, and a reduced-motion rest state. It remains a standalone project; its Flourish UI catalog page is not included yet.
 

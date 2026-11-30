@@ -1,0 +1,44 @@
+{
+  "name": "daymark-habit-checklist",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A React habit checklist with daily goals, progress, and completion feedback.",
+  "author": {
+    "name": "Zuhaib Rashid",
+    "email": "zuhaibrashid01@gmail.com",
+    "url": "https://www.zuhaibrashid.com"
+  },
+  "packageManager": "pnpm@12.6.0",
+  "keywords": [
+    "react",
+    "nextjs",
+    "habit-checklist",
+    "habit-tracker",
+    "daily-goals",
+    "framer-motion"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^14.1.0",
+    "lucide-react": "^1.16.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwind-merge": "^3.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "homepage": "https://flourish-ui.vercel.app/components/daymark-habit-checklist"
+}
