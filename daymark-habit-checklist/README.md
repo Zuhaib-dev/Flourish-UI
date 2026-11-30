@@ -24,6 +24,7 @@ Open `http://localhost:3000` to try the checklist.
 ## Use the component
 
 ```tsx
+import { BookOpen, GlassWater } from "lucide-react";
 import HabitChecklist, { type Habit } from "@/components/ui/habit-checklist";
 
 const routine: Habit[] = [

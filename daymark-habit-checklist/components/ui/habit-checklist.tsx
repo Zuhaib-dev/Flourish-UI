@@ -135,6 +135,9 @@ export function HabitChecklist({
 }: HabitChecklistProps) {
   const [habits, setHabits] = useState(initialHabits);
   const [resolvedDateLabel, setResolvedDateLabel] = useState(dateLabel ?? "Today");
+  const [doneOrder, setDoneOrder] = useState<string[]>(() => initialHabits.filter((h) => h.done).map((h) => h.id));
+  const [burst, setBurst] = useState(0);
+  const celebrated = useRef(initialHabits.every((h) => h.done));
   const prefersReducedMotion = useReducedMotion();
 
   useEffect(() => {
@@ -142,9 +145,6 @@ export function HabitChecklist({
       dateLabel ?? new Date().toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" }),
     );
   }, [dateLabel]);
-  const [doneOrder, setDoneOrder] = useState<string[]>(() => initialHabits.filter((h) => h.done).map((h) => h.id));
-  const [burst, setBurst] = useState(0);
-  const celebrated = useRef(initialHabits.every((h) => h.done));
 
   const doneCount = habits.filter((h) => h.done).length;
   const allDone = doneCount === habits.length && habits.length > 0;
@@ -190,15 +190,15 @@ export function HabitChecklist({
   return (
     <MotionConfig reducedMotion="user">
       <div
-      className={cn(
-        "relative w-full max-w-sm rounded-3xl border border-zinc-200/80 bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_12px_32px_-12px_rgba(0,0,0,0.12)]",
-        "dark:border-zinc-800 dark:bg-zinc-900 dark:shadow-black/40",
-        className,
-      )}
-    >
+        className={cn(
+          "relative w-full max-w-sm rounded-3xl border border-zinc-200/80 bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_12px_32px_-12px_rgba(0,0,0,0.12)]",
+          "dark:border-zinc-800 dark:bg-zinc-900 dark:shadow-black/40",
+          className,
+        )}
+      >
       <div className="flex items-end justify-between">
         <div>
-          <p className="text-[11px] font-medium uppercase tracking-wider text-zinc-400 dark:text-zinc-500">{dateLabel}</p>
+          <p className="text-[11px] font-medium uppercase tracking-wider text-zinc-400 dark:text-zinc-500">{resolvedDateLabel}</p>
           <h3 className="mt-0.5 text-xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">{title}</h3>
         </div>
         <div className="relative">
