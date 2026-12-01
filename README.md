@@ -29,7 +29,40 @@
 
 ---
 
-## 🆕 Recently published components
+## 🆕 Recently added components
+
+### ✨ [Habit Checklist](./habit-checklist)
+A daily habit checklist with completion sorting, counted goals, progress, and streak feedback. It is available as a standalone component and has not been added to the website catalog.
+
+<div align="center">
+  <img src="./habit-checklist/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Habit Checklist preview showing a dark daily habit tracker with progress, streak, and counted water goal" />
+</div>
+
+[📁 Source and setup](./habit-checklist)
+
+---
+
+### ✳️ [Chromagrid Shader](./chromagrid-shader)
+An animated WebGL dot-grid background with a cyan palette, perceptual color blending, and a reduced-motion rest state. It is available as a standalone component and has not been added to the website catalog.
+
+<div align="center">
+  <img src="./chromagrid-shader/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Chromagrid Shader preview showing a cyan dot grid over a deep teal shader background" />
+</div>
+
+[📁 Source and setup](./chromagrid-shader)
+
+---
+
+### 📆 [Tear-Off Calendar](./tear-off-calendar)
+A paper-style monthly calendar with a draggable tear-off sheet, month navigation, date zoom, and color-coded handwritten sticky notes. It is available as a standalone component and has not been added to the website catalog.
+
+<div align="center">
+  <img src="./tear-off-calendar/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Tear-Off Calendar preview showing a paper month grid with three pinned notes beside the red date panel" />
+</div>
+
+[📁 Source and setup](./tear-off-calendar)
+
+---
 
 ### 🧸 [Fuzzfall Footer](./fuzzfall-footer)
 A 3D React footer where six fuzzy characters tumble into place, react to dragging, and hop on click. [View the component page](https://flourish-ui.vercel.app/components/fuzzfall-footer) or open its [live preview](https://flourish-ui.vercel.app/previews/fuzzfall-footer).
@@ -50,41 +83,6 @@ An editorial loading sequence that unfolds seven photographs through a fan, rota
 </div>
 
 [📁 Source and setup](./guideline-fan-preloader)
-
----
-
-## 🧪 Standalone components in progress
-
-### ✨ [Habit Checklist](./habit-checklist)
-A daily habit checklist with completion sorting, counted goals, progress, and streak feedback. It remains standalone; the Flourish UI catalog page is not included yet.
-
-<div align="center">
-  <img src="./habit-checklist/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Habit Checklist preview showing a dark daily habit tracker with progress, streak, and counted water goal" />
-</div>
-
-[📁 Source and setup](./habit-checklist)
-
----
-
-### ✳️ [Chromagrid Shader](./chromagrid-shader)
-An animated WebGL dot-grid background with a cyan palette, perceptual color blending, and a reduced-motion rest state. It remains a standalone project; its Flourish UI catalog page is not included yet.
-
-<div align="center">
-  <img src="./chromagrid-shader/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Chromagrid Shader preview showing a cyan dot grid over a deep teal shader background" />
-</div>
-
-[📁 Source and setup](./chromagrid-shader)
-
----
-
-### 📆 [Tear-Off Calendar](./tear-off-calendar)
-A paper-style monthly calendar with a draggable tear-off sheet, month navigation, date zoom, and color-coded handwritten sticky notes. It remains a standalone project for now; its Flourish UI catalog page is not included yet.
-
-<div align="center">
-  <img src="./tear-off-calendar/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Tear-Off Calendar preview showing a paper month grid with three pinned notes beside the red date panel" />
-</div>
-
-[📁 Source and setup](./tear-off-calendar)
 
 ---
 
