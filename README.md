@@ -31,6 +31,15 @@
 
 ## 🆕 Recently added components
 
+### 🗺️ [Contour Flow](./contour-flow)
+An interactive topographic background for React sections, with pointer-driven hills and ripples, motion-aware animation, and a Canvas 2D fallback. It is available as a standalone component and has not been added to the website catalog.
+
+Preview image pending; it will be added as `contour-flow/public/Preview.png`.
+
+[📁 Source and setup](./contour-flow)
+
+---
+
 ### ✨ [Habit Checklist](./habit-checklist)
 A daily habit checklist with completion sorting, counted goals, progress, and streak feedback. It is available as a standalone component and has not been added to the website catalog.
 
