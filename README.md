@@ -34,7 +34,9 @@
 ### 🗺️ [Contour Flow](./contour-flow)
 An interactive topographic background for React sections, with pointer-driven hills and ripples, motion-aware animation, and a Canvas 2D fallback. It is available as a standalone component and has not been added to the website catalog.
 
-Preview image pending; it will be added as `contour-flow/public/Preview.png`.
+<div align="center">
+  <img src="./contour-flow/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Contour Flow preview showing dark animated topographic contour lines" />
+</div>
 
 [📁 Source and setup](./contour-flow)
 

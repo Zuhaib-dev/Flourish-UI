@@ -10,7 +10,9 @@ This is a standalone component project. Its prepared canonical URL is `/componen
 
 ## Preview
 
-The preview image is pending. Save it as `public/Preview.png` when ready; social card metadata is configured for that path.
+<div align="center">
+  <img src="./public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Contour Flow preview showing dark animated topographic contour lines" />
+</div>
 
 ## Quick start
 
