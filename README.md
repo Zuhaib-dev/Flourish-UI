@@ -31,6 +31,15 @@
 
 ## 🆕 Recently added components
 
+### 🕳️ [Etched Accretion](./etched-accretion)
+A procedural WebGL2 black-hole hero background with a crimson accretion disk, nebula contours, pointer parallax, and a reduced-motion still frame. It is available as a standalone component and has not been added to the website catalog.
+
+The preview image is pending; it will be added as `etched-accretion/public/Preview.png`.
+
+[📁 Source and setup](./etched-accretion)
+
+---
+
 ### 🗺️ [Contour Flow](./contour-flow)
 An interactive topographic background for React sections, with pointer-driven hills and ripples, motion-aware animation, and a Canvas 2D fallback. It is available as a standalone component and has not been added to the website catalog.
 
