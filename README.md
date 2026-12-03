@@ -34,7 +34,9 @@
 ### 🕳️ [Etched Accretion](./etched-accretion)
 A procedural WebGL2 black-hole hero background with a crimson accretion disk, nebula contours, pointer parallax, and a reduced-motion still frame. It is available as a standalone component and has not been added to the website catalog.
 
-The preview image is pending; it will be added as `etched-accretion/public/Preview.png`.
+<div align="center">
+  <img src="./etched-accretion/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Etched Accretion preview showing a dark black hole surrounded by crimson orbital streaks" />
+</div>
 
 [📁 Source and setup](./etched-accretion)
 
