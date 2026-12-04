@@ -1,4 +1,4 @@
-import { HabitChecklist } from "@/components/ui/habit-checklist";
+import { HabitChecklist } from "./habit-checklist";
 
 export default function HabitChecklistDemo() {
   return <HabitChecklist />;

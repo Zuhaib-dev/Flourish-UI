@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { TearOffCalendar, type CalendarNotes } from "@/components/ui/tear-off-calendar";
+import { TearOffCalendar, type CalendarNotes } from "./tear-off-calendar";
 
 function sampleNotes(): CalendarNotes {
   const now = new Date();

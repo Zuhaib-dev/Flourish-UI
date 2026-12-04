@@ -1,6 +1,6 @@
 "use client"
 
-import EtchedAccretion from "@/components/ui/etched-accretion"
+import EtchedAccretion from "./etched-accretion"
 
 export default function Demo() {
   return (

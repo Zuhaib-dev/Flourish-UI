@@ -325,74 +325,76 @@ export function ChromagridShader({ className }: { className?: string }) {
     pendingContextReleases.delete(canvas)
     const gl = canvas.getContext("webgl", { antialias: false })
     if (!gl) return
+    const surface = canvas as HTMLCanvasElement
+    const context = gl as WebGLRenderingContext
 
     const compile = (type: number, src: string) => {
-      const s = gl.createShader(type)!
-      gl.shaderSource(s, src)
-      gl.compileShader(s)
+      const s = context.createShader(type)!
+      context.shaderSource(s, src)
+      context.compileShader(s)
       return s
     }
-    const program = gl.createProgram()!
-    const vertexShader = compile(gl.VERTEX_SHADER, VERT)
-    const fragmentShader = compile(gl.FRAGMENT_SHADER, FRAG)
-    gl.attachShader(program, vertexShader)
-    gl.attachShader(program, fragmentShader)
-    gl.linkProgram(program)
-    gl.deleteShader(vertexShader)
-    gl.deleteShader(fragmentShader)
-    gl.useProgram(program)
+    const program = context.createProgram()!
+    const vertexShader = compile(context.VERTEX_SHADER, VERT)
+    const fragmentShader = compile(context.FRAGMENT_SHADER, FRAG)
+    context.attachShader(program, vertexShader)
+    context.attachShader(program, fragmentShader)
+    context.linkProgram(program)
+    context.deleteShader(vertexShader)
+    context.deleteShader(fragmentShader)
+    context.useProgram(program)
 
-    const buf = gl.createBuffer()
-    gl.bindBuffer(gl.ARRAY_BUFFER, buf)
-    gl.bufferData(
-      gl.ARRAY_BUFFER,
+    const buf = context.createBuffer()
+    context.bindBuffer(context.ARRAY_BUFFER, buf)
+    context.bufferData(
+      context.ARRAY_BUFFER,
       new Float32Array([-1, -1, 3, -1, -1, 3]),
-      gl.STATIC_DRAW,
+      context.STATIC_DRAW,
     )
-    const loc = gl.getAttribLocation(program, "a_position")
-    gl.enableVertexAttribArray(loc)
-    gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0)
+    const loc = context.getAttribLocation(program, "a_position")
+    context.enableVertexAttribArray(loc)
+    context.vertexAttribPointer(loc, 2, context.FLOAT, false, 0, 0)
 
     const uni = {
-      colors: gl.getUniformLocation(program, "u_colors"),
-      scene: gl.getUniformLocation(program, "u_scene"),
-      shape: gl.getUniformLocation(program, "u_shape"),
-      surface: gl.getUniformLocation(program, "u_surface"),
-      finish: gl.getUniformLocation(program, "u_finish"),
-      transform: gl.getUniformLocation(program, "u_transform"),
-      space: gl.getUniformLocation(program, "u_space"),
-      cursor: gl.getUniformLocation(program, "u_cursor"),
+      colors: context.getUniformLocation(program, "u_colors"),
+      scene: context.getUniformLocation(program, "u_scene"),
+      shape: context.getUniformLocation(program, "u_shape"),
+      surface: context.getUniformLocation(program, "u_surface"),
+      finish: context.getUniformLocation(program, "u_finish"),
+      transform: context.getUniformLocation(program, "u_transform"),
+      space: context.getUniformLocation(program, "u_space"),
+      cursor: context.getUniformLocation(program, "u_cursor"),
     }
-    gl.uniform3fv(uni.colors, new Float32Array(UNIFORMS.colors.flat()))
-    gl.uniform4f(
+    context.uniform3fv(uni.colors, new Float32Array(UNIFORMS.colors.flat()))
+    context.uniform4f(
       uni.shape,
       UNIFORMS.scale,
       UNIFORMS.intensity,
       UNIFORMS.paramA,
       UNIFORMS.warp,
     )
-    gl.uniform4f(
+    context.uniform4f(
       uni.surface,
       UNIFORMS.detail,
       UNIFORMS.contrast,
       UNIFORMS.brightness,
       UNIFORMS.saturation,
     )
-    gl.uniform4f(
+    context.uniform4f(
       uni.finish,
       UNIFORMS.hue,
       UNIFORMS.vignette,
       UNIFORMS.blur,
       UNIFORMS.grain,
     )
-    gl.uniform4f(
+    context.uniform4f(
       uni.transform,
       UNIFORMS.seed,
       UNIFORMS.rotate,
       UNIFORMS.drift,
       UNIFORMS.oklab,
     )
-    gl.uniform4f(
+    context.uniform4f(
       uni.cursor,
       0,
       UNIFORMS.cursorEffect,
@@ -409,7 +411,7 @@ export function ChromagridShader({ className }: { className?: string }) {
     let pointerKnown = false
     let pointerClientX = 0
     let pointerClientY = 0
-    let bounds = canvas.getBoundingClientRect()
+    let bounds = surface.getBoundingClientRect()
     let raf = 0
     let lastNow: number | null = null
     let visible = document.visibilityState === "visible"
@@ -430,10 +432,10 @@ export function ChromagridShader({ className }: { className?: string }) {
       )
       const width = Math.max(1, Math.round(rawWidth * pixelScale))
       const height = Math.max(1, Math.round(rawHeight * pixelScale))
-      if (canvas.width !== width || canvas.height !== height) {
-        canvas.width = width
-        canvas.height = height
-        gl.viewport(0, 0, width, height)
+      if (surface.width !== width || surface.height !== height) {
+        surface.width = width
+        surface.height = height
+        context.viewport(0, 0, width, height)
       }
     }
 
@@ -476,7 +478,7 @@ export function ChromagridShader({ className }: { className?: string }) {
       pointerKnown = true
       pointerClientX = event.clientX
       pointerClientY = event.clientY
-      bounds = canvas.getBoundingClientRect()
+      bounds = surface.getBoundingClientRect()
       updatePointerTarget()
     }
     const onPointerLeave = () => {
@@ -485,7 +487,7 @@ export function ChromagridShader({ className }: { className?: string }) {
       requestRender()
     }
     const updateLayout = () => {
-      bounds = canvas.getBoundingClientRect()
+      bounds = surface.getBoundingClientRect()
       resizeCanvas()
       updatePointerTarget()
       requestRender()
@@ -532,30 +534,30 @@ export function ChromagridShader({ className }: { className?: string }) {
       mouseY += (targetY - mouseY) * follow
       cursorPresence += (targetPresence - cursorPresence) * follow
       resizeCanvas()
-      const width = canvas.width
-      const height = canvas.height
-      gl.uniform4f(
+      const width = surface.width
+      const height = surface.height
+      context.uniform4f(
         uni.scene,
         width,
         height,
         prefersReducedMotion ? 0 : ((now - start) / 1000) * UNIFORMS.timeScale,
         UNIFORMS.colorCount,
       )
-      gl.uniform4f(
+      context.uniform4f(
         uni.space,
         UNIFORMS.offsetX,
         UNIFORMS.offsetY,
         mouseX,
         mouseY,
       )
-      gl.uniform4f(
+      context.uniform4f(
         uni.cursor,
         UNIFORMS.cursorEnabled ? cursorPresence : 0,
         UNIFORMS.cursorEffect,
         UNIFORMS.cursorStrength,
         UNIFORMS.cursorRadius,
       )
-      gl.drawArrays(gl.TRIANGLES, 0, 3)
+      context.drawArrays(context.TRIANGLES, 0, 3)
       const pointerSettling =
         Math.abs(targetX - mouseX) > 0.001 ||
         Math.abs(targetY - mouseY) > 0.001 ||
@@ -582,14 +584,14 @@ export function ChromagridShader({ className }: { className?: string }) {
           onPointerLeave,
         )
       }
-      gl.deleteBuffer(buf)
-      gl.deleteProgram(program)
+      context.deleteBuffer(buf)
+      context.deleteProgram(program)
       const releaseTimer = window.setTimeout(() => {
         if (pendingContextReleases.get(canvas) !== releaseTimer) return
         pendingContextReleases.delete(canvas)
-        gl.getExtension("WEBGL_lose_context")?.loseContext()
-        canvas.width = 1
-        canvas.height = 1
+        context.getExtension("WEBGL_lose_context")?.loseContext()
+        surface.width = 1
+        surface.height = 1
       }, 0)
       pendingContextReleases.set(canvas, releaseTimer)
     }

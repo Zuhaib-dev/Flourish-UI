@@ -755,7 +755,7 @@ function Sticky({ note, tilt, editable, fresh, leaving, inputRef, onChange, onSa
       <div className={cn("toc-sticky", fresh && "toc-fresh", leaving && "toc-leaving")} style={{ background: `linear-gradient(165deg, ${from}, ${to})` }}>
         <span className="toc-sticky-curl" aria-hidden />
         <textarea
-          ref={inputRef}
+          ref={inputRef as never}
           value={note.text}
           readOnly={!editable}
           tabIndex={editable ? 0 : -1}
