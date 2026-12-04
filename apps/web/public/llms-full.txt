@@ -545,7 +545,7 @@ No. Installing via `shadcn` CLI copies the clean TypeScript/React source code di
 - **Install Command**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/fuzzfall-footer.json`
 - **Source Code API**: `https://flourish-ui.vercel.app/api/components/fuzzfall-footer/source`
 
-### 61. Guideline Fan Preloader (`guideline-fan-preloader`)
+### 56. Guideline Fan Preloader (`guideline-fan-preloader`)
 - **Category**: Motion & Physics
 - **Description**: An editorial React preloader that unfolds seven photographs through a fan, a rotating cube, a picture ring, and a double-sided print.
 - **Tags**: preloader, loading-animation, editorial, image-gallery, motion, typescript
