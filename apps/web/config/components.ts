@@ -959,7 +959,7 @@ export const components: ComponentEntry[] = [
     "tone": "coral",
     "dependencies": [],
     "previewImage": "/previews/guideline-fan-preloader.webp"
-  },,
+  },
   {
     "slug": "habit-checklist",
     "title": "Habit Checklist",
