@@ -11,7 +11,7 @@
     <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" /></a>
     <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" /></a>
     <a href="https://www.framer.com/motion/"><img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" /></a>
-    <a href="https://flourish-ui.vercel.app"><img src="https://img.shields.io/badge/56_Live_Components-flourish--ui-00a2ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Components" /></a>
+    <a href="https://flourish-ui.vercel.app"><img src="https://img.shields.io/badge/61_Live_Components-flourish--ui-00a2ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Components" /></a>
   </p>
   
   <p align="center">
