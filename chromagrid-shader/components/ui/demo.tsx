@@ -1,6 +1,6 @@
 "use client";
 
-import { ChromagridShader } from "@/components/ui/chromagrid-shader";
+import { ChromagridShader } from "./chromagrid-shader";
 
 export default function ChromagridDemo() {
   return (

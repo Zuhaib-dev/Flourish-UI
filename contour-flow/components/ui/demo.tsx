@@ -1,6 +1,6 @@
 "use client";
 
-import { TopographyBackground } from "@/components/ui/backgrounds-topography";
+import { TopographyBackground } from "./backgrounds-topography";
 
 export default function TopographyBackgroundDemo() {
   return (
