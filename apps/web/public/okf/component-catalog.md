@@ -1,7 +1,7 @@
 --- 
 type: ItemList
 title: Flourish UI Component Directory & Taxonomy
-description: Categorized directory of all 56 interactive React components in Flourish UI.
+description: Categorized directory of all 61 interactive React components in Flourish UI.
 resource: https://flourish-ui.vercel.app/components
 tags: [catalog, components, taxonomy, directory]
 timestamp: 2026-10-24
@@ -9,7 +9,7 @@ timestamp: 2026-10-24
 
 # Flourish UI Component Catalog
 
-Flourish UI categorizes its 56 components into 6 distinct design aesthetics:
+Flourish UI categorizes its 61 components into 6 distinct design aesthetics:
 
 ## Shaders & WebGL
 
@@ -49,6 +49,25 @@ Flourish UI categorizes its 56 components into 6 distinct design aesthetics:
 - **URL**: https://flourish-ui.vercel.app/components/emberveil-shader
 - **Install**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/emberveil-shader.json`
 - **Source Code**: https://flourish-ui.vercel.app/api/components/emberveil-shader/source
+
+
+### Etched Accretion (`etched-accretion`)
+- **Description**: A procedural WebGL2 black-hole background with a tilted accretion disk, contour-cut nebula clouds, pointer parallax, and reduced-motion support.
+- **URL**: https://flourish-ui.vercel.app/components/etched-accretion
+- **Install**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/etched-accretion.json`
+- **Source Code**: https://flourish-ui.vercel.app/api/components/etched-accretion/source
+
+### Contour Flow (`contour-flow`)
+- **Description**: A procedural topographic background with pointer-driven hills and click ripples, reduced-motion support, and a Canvas 2D fallback.
+- **URL**: https://flourish-ui.vercel.app/components/contour-flow
+- **Install**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/contour-flow.json`
+- **Source Code**: https://flourish-ui.vercel.app/api/components/contour-flow/source
+
+### Chromagrid Shader (`chromagrid-shader`)
+- **Description**: A full-bleed WebGL dot-grid background with a cyan palette, perceptual color blending, film grain, and reduced-motion support.
+- **URL**: https://flourish-ui.vercel.app/components/chromagrid-shader
+- **Install**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/chromagrid-shader.json`
+- **Source Code**: https://flourish-ui.vercel.app/api/components/chromagrid-shader/source
 
 ## Skeuomorphic & 3D
 
@@ -262,6 +281,19 @@ Flourish UI categorizes its 56 components into 6 distinct design aesthetics:
 - **URL**: https://flourish-ui.vercel.app/components/travel-booking-bento
 - **Install**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/travel-booking-bento.json`
 - **Source Code**: https://flourish-ui.vercel.app/api/components/travel-booking-bento/source
+
+
+### Habit Checklist (`habit-checklist`)
+- **Description**: A daily habit checklist with completion sorting, counted goals, progress tracking, and streak feedback.
+- **URL**: https://flourish-ui.vercel.app/components/habit-checklist
+- **Install**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/habit-checklist.json`
+- **Source Code**: https://flourish-ui.vercel.app/api/components/habit-checklist/source
+
+### Tear-Off Calendar (`tear-off-calendar`)
+- **Description**: A paper-style monthly calendar with a draggable tear-off sheet, month navigation, date zoom, and color-coded sticky notes.
+- **URL**: https://flourish-ui.vercel.app/components/tear-off-calendar
+- **Install**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/tear-off-calendar.json`
+- **Source Code**: https://flourish-ui.vercel.app/api/components/tear-off-calendar/source
 
 ## Interactive Surfaces
 

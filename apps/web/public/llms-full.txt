@@ -12,7 +12,7 @@
 - Open Knowledge Format (OKF): https://flourish-ui.vercel.app/okf/index.md
 - GitHub Repository: https://github.com/Zuhaib-dev/Flourish-UI
 - License: MIT (100% Free for personal and commercial usage)
-- Total Components Cataloged: 56
+- Total Components Cataloged: 61
 - Total Design Categories: 6
 
 ## How to Install Components
@@ -545,7 +545,7 @@ No. Installing via `shadcn` CLI copies the clean TypeScript/React source code di
 - **Install Command**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/fuzzfall-footer.json`
 - **Source Code API**: `https://flourish-ui.vercel.app/api/components/fuzzfall-footer/source`
 
-### 56. Guideline Fan Preloader (`guideline-fan-preloader`)
+### 61. Guideline Fan Preloader (`guideline-fan-preloader`)
 - **Category**: Motion & Physics
 - **Description**: An editorial React preloader that unfolds seven photographs through a fan, a rotating cube, a picture ring, and a double-sided print.
 - **Tags**: preloader, loading-animation, editorial, image-gallery, motion, typescript
@@ -554,3 +554,58 @@ No. Installing via `shadcn` CLI copies the clean TypeScript/React source code di
 - **Install Command**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/guideline-fan-preloader.json`
 - **Source Code API**: `https://flourish-ui.vercel.app/api/components/guideline-fan-preloader/source`
 
+
+
+### 57. Etched Accretion (`etched-accretion`)
+- **Category**: Shaders & WebGL
+- **Description**: A procedural WebGL2 black-hole background with a tilted accretion disk, contour-cut nebula clouds, pointer parallax, and reduced-motion support.
+- **Tags**: shader, webgl, background, space, typescript
+- **Dependencies**: `None`
+- **Component URL**: https://flourish-ui.vercel.app/components/etched-accretion
+- **Preview**: https://flourish-ui.vercel.app/previews/etched-accretion.jpg
+- **Install Command**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/etched-accretion.json`
+- **Source Code API**: `https://flourish-ui.vercel.app/api/components/etched-accretion/source`
+
+
+### 58. Contour Flow (`contour-flow`)
+- **Category**: Shaders & WebGL
+- **Description**: A procedural topographic background with pointer-driven hills and click ripples, reduced-motion support, and a Canvas 2D fallback.
+- **Tags**: shader, webgl, canvas, background, motion, typescript
+- **Dependencies**: `@animate-ui/react`, `clsx`, `motion`, `tailwind-merge`
+- **Component URL**: https://flourish-ui.vercel.app/components/contour-flow
+- **Preview**: https://flourish-ui.vercel.app/previews/contour-flow.jpg
+- **Install Command**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/contour-flow.json`
+- **Source Code API**: `https://flourish-ui.vercel.app/api/components/contour-flow/source`
+
+
+### 59. Habit Checklist (`habit-checklist`)
+- **Category**: Dashboards & Editors
+- **Description**: A daily habit checklist with completion sorting, counted goals, progress tracking, and streak feedback.
+- **Tags**: habits, checklist, dashboard, motion, typescript
+- **Dependencies**: `clsx`, `framer-motion`, `lucide-react`, `tailwind-merge`
+- **Component URL**: https://flourish-ui.vercel.app/components/habit-checklist
+- **Preview**: https://flourish-ui.vercel.app/previews/habit-checklist.jpg
+- **Install Command**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/habit-checklist.json`
+- **Source Code API**: `https://flourish-ui.vercel.app/api/components/habit-checklist/source`
+
+
+### 60. Chromagrid Shader (`chromagrid-shader`)
+- **Category**: Shaders & WebGL
+- **Description**: A full-bleed WebGL dot-grid background with a cyan palette, perceptual color blending, film grain, and reduced-motion support.
+- **Tags**: shader, webgl, background, typescript
+- **Dependencies**: `None`
+- **Component URL**: https://flourish-ui.vercel.app/components/chromagrid-shader
+- **Preview**: https://flourish-ui.vercel.app/previews/chromagrid-shader.jpg
+- **Install Command**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/chromagrid-shader.json`
+- **Source Code API**: `https://flourish-ui.vercel.app/api/components/chromagrid-shader/source`
+
+
+### 61. Tear-Off Calendar (`tear-off-calendar`)
+- **Category**: Dashboards & Editors
+- **Description**: A paper-style monthly calendar with a draggable tear-off sheet, month navigation, date zoom, and color-coded sticky notes.
+- **Tags**: calendar, dashboard, notes, motion, typescript
+- **Dependencies**: `@phosphor-icons/react`
+- **Component URL**: https://flourish-ui.vercel.app/components/tear-off-calendar
+- **Preview**: https://flourish-ui.vercel.app/previews/tear-off-calendar.jpg
+- **Install Command**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/tear-off-calendar.json`
+- **Source Code API**: `https://flourish-ui.vercel.app/api/components/tear-off-calendar/source`

@@ -330,11 +330,11 @@
           },
           "total": {
             "type": "integer",
-            "example": 56
+            "example": 61
           },
           "count": {
             "type": "integer",
-            "example": 56
+            "example": 61
           },
           "offset": {
             "type": "integer",
@@ -446,7 +446,7 @@
           },
           "totalComponents": {
             "type": "integer",
-            "example": 56
+            "example": 61
           },
           "categories": {
             "type": "array",

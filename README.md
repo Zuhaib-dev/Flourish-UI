@@ -3,7 +3,7 @@
   <p align="center">
     <strong>A premium, highly interactive UI component library crafted for modern web applications.</strong>
     <br />
-    An artisanal collection of 56+ high-fidelity components and design experiments built with React, Next.js, WebGL, Framer Motion, and Tailwind CSS.
+    An artisanal collection of 61+ high-fidelity components and design experiments built with React, Next.js, WebGL, Framer Motion, and Tailwind CSS.
   </p>
   
   <p align="center">
@@ -32,7 +32,7 @@
 ## 🆕 Recently added components
 
 ### 🕳️ [Etched Accretion](./etched-accretion)
-A procedural WebGL2 black-hole hero background with a crimson accretion disk, nebula contours, pointer parallax, and a reduced-motion still frame. It is available as a standalone component and has not been added to the website catalog.
+A procedural WebGL2 black-hole hero background with a crimson accretion disk, nebula contours, pointer parallax, and a reduced-motion still frame. [View the component page](https://flourish-ui.vercel.app/components/etched-accretion) or open its [live preview](https://flourish-ui.vercel.app/previews/etched-accretion).
 
 <div align="center">
   <img src="./etched-accretion/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Etched Accretion preview showing a dark black hole surrounded by crimson orbital streaks" />
@@ -43,7 +43,7 @@ A procedural WebGL2 black-hole hero background with a crimson accretion disk, ne
 ---
 
 ### 🗺️ [Contour Flow](./contour-flow)
-An interactive topographic background for React sections, with pointer-driven hills and ripples, motion-aware animation, and a Canvas 2D fallback. It is available as a standalone component and has not been added to the website catalog.
+An interactive topographic background for React sections, with pointer-driven hills and ripples, motion-aware animation, and a Canvas 2D fallback. [View the component page](https://flourish-ui.vercel.app/components/contour-flow) or open its [live preview](https://flourish-ui.vercel.app/previews/contour-flow).
 
 <div align="center">
   <img src="./contour-flow/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Contour Flow preview showing dark animated topographic contour lines" />
@@ -54,7 +54,7 @@ An interactive topographic background for React sections, with pointer-driven hi
 ---
 
 ### ✨ [Habit Checklist](./habit-checklist)
-A daily habit checklist with completion sorting, counted goals, progress, and streak feedback. It is available as a standalone component and has not been added to the website catalog.
+A daily habit checklist with completion sorting, counted goals, progress, and streak feedback. [View the component page](https://flourish-ui.vercel.app/components/habit-checklist) or open its [live preview](https://flourish-ui.vercel.app/previews/habit-checklist).
 
 <div align="center">
   <img src="./habit-checklist/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Habit Checklist preview showing a dark daily habit tracker with progress, streak, and counted water goal" />
@@ -65,7 +65,7 @@ A daily habit checklist with completion sorting, counted goals, progress, and st
 ---
 
 ### ✳️ [Chromagrid Shader](./chromagrid-shader)
-An animated WebGL dot-grid background with a cyan palette, perceptual color blending, and a reduced-motion rest state. It is available as a standalone component and has not been added to the website catalog.
+An animated WebGL dot-grid background with a cyan palette, perceptual color blending, and a reduced-motion rest state. [View the component page](https://flourish-ui.vercel.app/components/chromagrid-shader) or open its [live preview](https://flourish-ui.vercel.app/previews/chromagrid-shader).
 
 <div align="center">
   <img src="./chromagrid-shader/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Chromagrid Shader preview showing a cyan dot grid over a deep teal shader background" />
@@ -76,7 +76,7 @@ An animated WebGL dot-grid background with a cyan palette, perceptual color blen
 ---
 
 ### 📆 [Tear-Off Calendar](./tear-off-calendar)
-A paper-style monthly calendar with a draggable tear-off sheet, month navigation, date zoom, and color-coded handwritten sticky notes. It is available as a standalone component and has not been added to the website catalog.
+A paper-style monthly calendar with a draggable tear-off sheet, month navigation, date zoom, and color-coded handwritten sticky notes. [View the component page](https://flourish-ui.vercel.app/components/tear-off-calendar) or open its [live preview](https://flourish-ui.vercel.app/previews/tear-off-calendar).
 
 <div align="center">
   <img src="./tear-off-calendar/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Tear-Off Calendar preview showing a paper month grid with three pinned notes beside the red date panel" />
@@ -109,67 +109,72 @@ An editorial loading sequence that unfolds seven photographs through a fan, rota
 ---
 
 <details>
-  <summary><b>📚 Quick Component Directory (All 56 Components)</b> — <i>Click to expand</i></summary>
+  <summary><b>📚 Quick Component Directory (All 61 Components)</b> — <i>Click to expand</i></summary>
   <br />
 
 | # | Component | Preview | Source Code |
 | :-: | :--- | :---: | :---: |
-| 1 | 🧸 **[Fuzzfall Footer](https://flourish-ui.vercel.app/components/fuzzfall-footer)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/fuzzfall-footer) | [📁 Code](./fuzzfall-footer) |
-| 2 | 🎞️ **[Guideline Fan Preloader](https://flourish-ui.vercel.app/components/guideline-fan-preloader)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/guideline-fan-preloader) | [📁 Code](./guideline-fan-preloader) |
-| 3 | ✨ **[Glyphwave Scramble](https://flourish-ui.vercel.app/components/glyphwave-scramble)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/glyphwave-scramble) | [📁 Code](./glyphwave-scramble) |
-| 4 | 🔥 **[Emberveil Shader](https://flourish-ui.vercel.app/components/emberveil-shader)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/emberveil-shader) | [📁 Code](./emberveil-shader) |
-| 5 | 💧 **[Liquid Glass Navbar — "Waterline"](https://flourish-ui.vercel.app/components/liquid-glass-navbar)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/liquid-glass-navbar) | [📁 Code](./liquid-glass-navbar) |
-| 6 | 👔 **[Product Rail Gallery](https://flourish-ui.vercel.app/components/product-rail-gallery)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/product-rail-gallery) | [📁 Code](./product-rail-gallery) |
-| 7 | 🌸 **[Botanical Pixel Dispersion](https://flourish-ui.vercel.app/components/botanical-pixel-dispersion)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/botanical-pixel-dispersion) | [📁 Code](./botanical-pixel-dispersion) |
-| 8 | 📎 **[Shelter Skin — Meet The Team Dossier](https://flourish-ui.vercel.app/components/shelter-skin-team-dossier)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/shelter-skin-team-dossier) | [📁 Code](./shelter-skin-team-dossier) |
-| 9 | 🍬 **[The Swedish Candy Cart of Your Dreams — Nectar](https://flourish-ui.vercel.app/components/swedish-candy-cart-hero)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/swedish-candy-cart-hero) | [📁 Code](./swedish-candy-cart-hero) |
-| 10 | 🌈 **[Prismatic Liquid Shader](https://flourish-ui.vercel.app/components/prismatic-liquid-shader)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/prismatic-liquid-shader) | [📁 Code](./prismatic-liquid-shader) |
-| 11 | ⏰ **[Morning, Mostly — Five Small Rituals](https://flourish-ui.vercel.app/components/morning-mostly-rituals)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/morning-mostly-rituals) | [📁 Code](./morning-mostly-rituals) |
-| 12 | 🐎 **[Sequel Frontier Footer](https://flourish-ui.vercel.app/components/sequel-frontier-footer)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/sequel-frontier-footer) | [📁 Code](./sequel-frontier-footer) |
-| 13 | 🧺 **[Letters from the garden](https://flourish-ui.vercel.app/components/letters-from-the-garden)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/letters-from-the-garden) | [📁 Code](./letters-from-the-garden) |
-| 14 | 🌸 **[Bloom Select](https://flourish-ui.vercel.app/components/bloom-select)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/bloom-select) | [📁 Code](./bloom-select) |
-| 15 | ✍️ **[Digital Signature Modal](https://flourish-ui.vercel.app/components/digital-signature-modal)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/digital-signature-modal) | [📁 Code](./digital-signature-modal) |
-| 16 | 🏡 **[Property Comparison Dashboard](https://flourish-ui.vercel.app/components/property-comparison-dashboard)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/property-comparison-dashboard) | [📁 Code](./property-comparison-dashboard) |
-| 17 | 📔 **[Digital Journal Album](https://flourish-ui.vercel.app/components/digital-journal-album)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/digital-journal-album) | [📁 Code](./digital-journal-album) |
-| 18 | ✈️ **[Voyage Planner](https://flourish-ui.vercel.app/components/voyage-planner)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/voyage-planner) | [📁 Code](./voyage-planner) |
-| 19 | 📊 **[Isometric Dashboard](https://flourish-ui.vercel.app/components/isometric-dashboard)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/isometric-dashboard) | [📁 Code](./isometric-dashboard) |
-| 20 | 📬 **[Skeuomorphic Verify Email](https://flourish-ui.vercel.app/components/skeuomorphic-verify-email)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/skeuomorphic-verify-email) | [📁 Code](./skeuomorphic-verify-email) |
-| 21 | 🌅 **[Daybreak Editorial](https://flourish-ui.vercel.app/components/daybreak-editorial)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/daybreak-editorial) | [📁 Code](./daybreak-editorial) |
-| 22 | 🖱️ **[Kinetic Hover](https://flourish-ui.vercel.app/components/kinetic-hover)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/kinetic-hover) | [📁 Code](./kinetic-hover) |
-| 23 | 📓 **[Skeuomorphic Notebook Guestbook](https://flourish-ui.vercel.app/components/skeuomorphic-notebook)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/skeuomorphic-notebook) | [📁 Code](./skeuomorphic-notebook) |
-| 24 | ☁️ **[Split Sign Up Modal](https://flourish-ui.vercel.app/components/split-signup-modal)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/split-signup-modal) | [📁 Code](./split-signup-modal) |
-| 25 | 🌊 **[Velocity Spring System](https://flourish-ui.vercel.app/components/velocity-spring-system)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/velocity-spring-system) | [📁 Code](./velocity-spring-system) |
-| 26 | 📈 **[Dashboard May Look Minimal](https://flourish-ui.vercel.app/components/dashboard-may-look-minimal)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/dashboard-may-look-minimal) | [📁 Code](./dashboard-may-look-minimal) |
-| 27 | 🤖 **[Agent Orchestration Dashboard](https://flourish-ui.vercel.app/components/agent-orchestration-dashboard)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/agent-orchestration-dashboard) | [📁 Code](./agent-orchestration-dashboard) |
-| 28 | 📅 **[Post Planner Calendar](https://flourish-ui.vercel.app/components/post-planner-calendar)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/post-planner-calendar) | [📁 Code](./post-planner-calendar) |
-| 29 | 🤖 **[SEO Agent Chat UI](https://flourish-ui.vercel.app/components/seo-agent-chat-ui)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/seo-agent-chat-ui) | [📁 Code](./seo-agent-chat-ui) |
-| 30 | 🎙️ **[Proma Content Workspace](https://flourish-ui.vercel.app/components/proma-content-workspace)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/proma-content-workspace) | [📁 Code](./proma-content-workspace) |
-| 31 | 🕸️ **[FlowAI Canvas](https://flourish-ui.vercel.app/components/flow-ai-canvas)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/flow-ai-canvas) | [📁 Code](./flow-ai-canvas) |
-| 32 | 🎨 **[Quadrant Workspace Setup](https://flourish-ui.vercel.app/components/quadrant-workspace-setup)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/quadrant-workspace-setup) | [📁 Code](./quadrant-workspace-setup) |
-| 33 | 🌴 **[Travel Booking Bento](https://flourish-ui.vercel.app/components/travel-booking-bento)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/travel-booking-bento) | [📁 Code](./travel-booking-bento) |
-| 34 | 🦄 **[Hero ASCII One](https://flourish-ui.vercel.app/components/hero-ascii-one)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/hero-ascii-one) | [📁 Code](./hero-ascii-one) |
-| 35 | 🎬 **[Prisma Hero](https://flourish-ui.vercel.app/components/prisma-hero)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/prisma-hero) | [📁 Code](./prisma-hero) |
-| 36 | 📊 **[Contribution Skyline](https://flourish-ui.vercel.app/components/contribution-skyline)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/contribution-skyline) | [📁 Code](./contribution-skyline) |
-| 37 | 🪐 **[Ink Orbit Hero](https://flourish-ui.vercel.app/components/ink-orbit-hero)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/ink-orbit-hero) | [📁 Code](./ink-orbit-hero) |
-| 38 | 🎟️ **[Ticket Stub Footer](https://flourish-ui.vercel.app/components/ticket-stub-footer)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/ticket-stub-footer) | [📁 Code](./ticket-stub-footer) |
-| 39 | ✨ **[Particle Wordmark](https://flourish-ui.vercel.app/components/particle-wordmark)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/particle-wordmark) | [📁 Code](./particle-wordmark) |
-| 40 | 🔲 **[Draggable Widget Grid](https://flourish-ui.vercel.app/components/draggable-widget-grid)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/draggable-widget-grid) | [📁 Code](./draggable-widget-grid) |
-| 41 | 🚶‍♂️ **[Skiper39 - Crowd Canvas](https://flourish-ui.vercel.app/components/skiper39)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/skiper39) | [📁 Code](./skiper39) |
-| 42 | 🔐 **[Auth Section 1](https://flourish-ui.vercel.app/components/auth-section-1)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/auth-section-1) | [📁 Code](./auth-section-1) |
-| 43 | 🔗 **[Share File Dialog](https://flourish-ui.vercel.app/components/share-file-dialog)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/share-file-dialog) | [📁 Code](./share-file-dialog) |
-| 44 | 🔔 **[Live Notification Feed](https://flourish-ui.vercel.app/components/live-notification-feed)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/live-notification-feed) | [📁 Code](./live-notification-feed) |
-| 45 | 💳 **[Credit Card Form](https://flourish-ui.vercel.app/components/credit-card-form)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/credit-card-form) | [📁 Code](./credit-card-form) |
-| 46 | 🎟️ **[Admit One 3D Holographic Ticket](https://flourish-ui.vercel.app/components/admit-one-3-d-holographic-ticket)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/admit-one-3-d-holographic-ticket) | [📁 Code](./admit-one-3-d-holographic-ticket) |
-| 47 | 🔥 **[Cold Flame Drift](https://flourish-ui.vercel.app/components/cold-flame-drift)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/cold-flame-drift) | [📁 Code](./cold-flame-drift) |
-| 48 | 🌊 **[Waves Shaders](https://flourish-ui.vercel.app/components/waves-shaders-homlu-ui)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/waves-shaders-homlu-ui) | [📁 Code](./waves-shaders-homlu-ui) |
-| 49 | 🪩 **[Raster Dynamics Wordmark](https://flourish-ui.vercel.app/components/raster-dynamics-wordmark)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/raster-dynamics-wordmark) | [📁 Code](./raster-dynamics-wordmark) |
-| 50 | 📁 **[Liquid Glass Folder Stack](https://flourish-ui.vercel.app/components/liquid-glass-folder-stack)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/liquid-glass-folder-stack) | [📁 Code](./liquid-glass-folder-stack) |
-| 51 | 🎨 **[Storybook Play Canvas](https://flourish-ui.vercel.app/components/storybook-play-canvas)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/storybook-play-canvas) | [📁 Code](./storybook-play-canvas) |
-| 52 | 🚫 **[No Internet Offline 404](https://flourish-ui.vercel.app/components/404-error-page-component)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/404-error-page-component) | [📁 Code](./404-error-page-component) |
-| 53 | 🎨 **[Create from the Heart](https://flourish-ui.vercel.app/components/create-from-the-heart)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/create-from-the-heart) | [📁 Code](./create-from-the-heart) |
-| 54 | 🏡 **[House Savings Goal Card](https://flourish-ui.vercel.app/components/house-savings-goal-card)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/house-savings-goal-card) | [📁 Code](./house-savings-goal-card) |
-| 55 | 🌌 **[Genesis Onboarding Card](https://flourish-ui.vercel.app/components/genesis-onboarding-card)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/genesis-onboarding-card) | [📁 Code](./genesis-onboarding-card) |
-| 56 | 🎨 **[Design with Soul](https://flourish-ui.vercel.app/components/design-with-soul)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/design-with-soul) | [📁 Code](./design-with-soul) |
+| 1 | 🕳️ **[Etched Accretion](https://flourish-ui.vercel.app/components/etched-accretion)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/etched-accretion) | [📁 Code](./etched-accretion) |
+| 2 | 🗺️ **[Contour Flow](https://flourish-ui.vercel.app/components/contour-flow)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/contour-flow) | [📁 Code](./contour-flow) |
+| 3 | ✨ **[Habit Checklist](https://flourish-ui.vercel.app/components/habit-checklist)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/habit-checklist) | [📁 Code](./habit-checklist) |
+| 4 | ✳️ **[Chromagrid Shader](https://flourish-ui.vercel.app/components/chromagrid-shader)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/chromagrid-shader) | [📁 Code](./chromagrid-shader) |
+| 5 | 📆 **[Tear-Off Calendar](https://flourish-ui.vercel.app/components/tear-off-calendar)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/tear-off-calendar) | [📁 Code](./tear-off-calendar) |
+| 6 | 🧸 **[Fuzzfall Footer](https://flourish-ui.vercel.app/components/fuzzfall-footer)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/fuzzfall-footer) | [📁 Code](./fuzzfall-footer) |
+| 7 | 🎞️ **[Guideline Fan Preloader](https://flourish-ui.vercel.app/components/guideline-fan-preloader)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/guideline-fan-preloader) | [📁 Code](./guideline-fan-preloader) |
+| 8 | ✨ **[Glyphwave Scramble](https://flourish-ui.vercel.app/components/glyphwave-scramble)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/glyphwave-scramble) | [📁 Code](./glyphwave-scramble) |
+| 9 | 🔥 **[Emberveil Shader](https://flourish-ui.vercel.app/components/emberveil-shader)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/emberveil-shader) | [📁 Code](./emberveil-shader) |
+| 10 | 💧 **[Liquid Glass Navbar — "Waterline"](https://flourish-ui.vercel.app/components/liquid-glass-navbar)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/liquid-glass-navbar) | [📁 Code](./liquid-glass-navbar) |
+| 11 | 👔 **[Product Rail Gallery](https://flourish-ui.vercel.app/components/product-rail-gallery)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/product-rail-gallery) | [📁 Code](./product-rail-gallery) |
+| 12 | 🌸 **[Botanical Pixel Dispersion](https://flourish-ui.vercel.app/components/botanical-pixel-dispersion)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/botanical-pixel-dispersion) | [📁 Code](./botanical-pixel-dispersion) |
+| 13 | 📎 **[Shelter Skin — Meet The Team Dossier](https://flourish-ui.vercel.app/components/shelter-skin-team-dossier)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/shelter-skin-team-dossier) | [📁 Code](./shelter-skin-team-dossier) |
+| 14 | 🍬 **[The Swedish Candy Cart of Your Dreams — Nectar](https://flourish-ui.vercel.app/components/swedish-candy-cart-hero)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/swedish-candy-cart-hero) | [📁 Code](./swedish-candy-cart-hero) |
+| 15 | 🌈 **[Prismatic Liquid Shader](https://flourish-ui.vercel.app/components/prismatic-liquid-shader)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/prismatic-liquid-shader) | [📁 Code](./prismatic-liquid-shader) |
+| 16 | ⏰ **[Morning, Mostly — Five Small Rituals](https://flourish-ui.vercel.app/components/morning-mostly-rituals)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/morning-mostly-rituals) | [📁 Code](./morning-mostly-rituals) |
+| 17 | 🐎 **[Sequel Frontier Footer](https://flourish-ui.vercel.app/components/sequel-frontier-footer)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/sequel-frontier-footer) | [📁 Code](./sequel-frontier-footer) |
+| 18 | 🧺 **[Letters from the garden](https://flourish-ui.vercel.app/components/letters-from-the-garden)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/letters-from-the-garden) | [📁 Code](./letters-from-the-garden) |
+| 19 | 🌸 **[Bloom Select](https://flourish-ui.vercel.app/components/bloom-select)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/bloom-select) | [📁 Code](./bloom-select) |
+| 20 | ✍️ **[Digital Signature Modal](https://flourish-ui.vercel.app/components/digital-signature-modal)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/digital-signature-modal) | [📁 Code](./digital-signature-modal) |
+| 21 | 🏡 **[Property Comparison Dashboard](https://flourish-ui.vercel.app/components/property-comparison-dashboard)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/property-comparison-dashboard) | [📁 Code](./property-comparison-dashboard) |
+| 22 | 📔 **[Digital Journal Album](https://flourish-ui.vercel.app/components/digital-journal-album)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/digital-journal-album) | [📁 Code](./digital-journal-album) |
+| 23 | ✈️ **[Voyage Planner](https://flourish-ui.vercel.app/components/voyage-planner)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/voyage-planner) | [📁 Code](./voyage-planner) |
+| 24 | 📊 **[Isometric Dashboard](https://flourish-ui.vercel.app/components/isometric-dashboard)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/isometric-dashboard) | [📁 Code](./isometric-dashboard) |
+| 25 | 📬 **[Skeuomorphic Verify Email](https://flourish-ui.vercel.app/components/skeuomorphic-verify-email)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/skeuomorphic-verify-email) | [📁 Code](./skeuomorphic-verify-email) |
+| 26 | 🌅 **[Daybreak Editorial](https://flourish-ui.vercel.app/components/daybreak-editorial)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/daybreak-editorial) | [📁 Code](./daybreak-editorial) |
+| 27 | 🖱️ **[Kinetic Hover](https://flourish-ui.vercel.app/components/kinetic-hover)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/kinetic-hover) | [📁 Code](./kinetic-hover) |
+| 28 | 📓 **[Skeuomorphic Notebook Guestbook](https://flourish-ui.vercel.app/components/skeuomorphic-notebook)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/skeuomorphic-notebook) | [📁 Code](./skeuomorphic-notebook) |
+| 29 | ☁️ **[Split Sign Up Modal](https://flourish-ui.vercel.app/components/split-signup-modal)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/split-signup-modal) | [📁 Code](./split-signup-modal) |
+| 30 | 🌊 **[Velocity Spring System](https://flourish-ui.vercel.app/components/velocity-spring-system)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/velocity-spring-system) | [📁 Code](./velocity-spring-system) |
+| 31 | 📈 **[Dashboard May Look Minimal](https://flourish-ui.vercel.app/components/dashboard-may-look-minimal)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/dashboard-may-look-minimal) | [📁 Code](./dashboard-may-look-minimal) |
+| 32 | 🤖 **[Agent Orchestration Dashboard](https://flourish-ui.vercel.app/components/agent-orchestration-dashboard)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/agent-orchestration-dashboard) | [📁 Code](./agent-orchestration-dashboard) |
+| 33 | 📅 **[Post Planner Calendar](https://flourish-ui.vercel.app/components/post-planner-calendar)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/post-planner-calendar) | [📁 Code](./post-planner-calendar) |
+| 34 | 🤖 **[SEO Agent Chat UI](https://flourish-ui.vercel.app/components/seo-agent-chat-ui)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/seo-agent-chat-ui) | [📁 Code](./seo-agent-chat-ui) |
+| 35 | 🎙️ **[Proma Content Workspace](https://flourish-ui.vercel.app/components/proma-content-workspace)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/proma-content-workspace) | [📁 Code](./proma-content-workspace) |
+| 36 | 🕸️ **[FlowAI Canvas](https://flourish-ui.vercel.app/components/flow-ai-canvas)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/flow-ai-canvas) | [📁 Code](./flow-ai-canvas) |
+| 37 | 🎨 **[Quadrant Workspace Setup](https://flourish-ui.vercel.app/components/quadrant-workspace-setup)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/quadrant-workspace-setup) | [📁 Code](./quadrant-workspace-setup) |
+| 38 | 🌴 **[Travel Booking Bento](https://flourish-ui.vercel.app/components/travel-booking-bento)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/travel-booking-bento) | [📁 Code](./travel-booking-bento) |
+| 39 | 🦄 **[Hero ASCII One](https://flourish-ui.vercel.app/components/hero-ascii-one)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/hero-ascii-one) | [📁 Code](./hero-ascii-one) |
+| 40 | 🎬 **[Prisma Hero](https://flourish-ui.vercel.app/components/prisma-hero)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/prisma-hero) | [📁 Code](./prisma-hero) |
+| 41 | 📊 **[Contribution Skyline](https://flourish-ui.vercel.app/components/contribution-skyline)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/contribution-skyline) | [📁 Code](./contribution-skyline) |
+| 42 | 🪐 **[Ink Orbit Hero](https://flourish-ui.vercel.app/components/ink-orbit-hero)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/ink-orbit-hero) | [📁 Code](./ink-orbit-hero) |
+| 43 | 🎟️ **[Ticket Stub Footer](https://flourish-ui.vercel.app/components/ticket-stub-footer)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/ticket-stub-footer) | [📁 Code](./ticket-stub-footer) |
+| 44 | ✨ **[Particle Wordmark](https://flourish-ui.vercel.app/components/particle-wordmark)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/particle-wordmark) | [📁 Code](./particle-wordmark) |
+| 45 | 🔲 **[Draggable Widget Grid](https://flourish-ui.vercel.app/components/draggable-widget-grid)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/draggable-widget-grid) | [📁 Code](./draggable-widget-grid) |
+| 46 | 🚶‍♂️ **[Skiper39 - Crowd Canvas](https://flourish-ui.vercel.app/components/skiper39)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/skiper39) | [📁 Code](./skiper39) |
+| 47 | 🔐 **[Auth Section 1](https://flourish-ui.vercel.app/components/auth-section-1)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/auth-section-1) | [📁 Code](./auth-section-1) |
+| 48 | 🔗 **[Share File Dialog](https://flourish-ui.vercel.app/components/share-file-dialog)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/share-file-dialog) | [📁 Code](./share-file-dialog) |
+| 49 | 🔔 **[Live Notification Feed](https://flourish-ui.vercel.app/components/live-notification-feed)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/live-notification-feed) | [📁 Code](./live-notification-feed) |
+| 50 | 💳 **[Credit Card Form](https://flourish-ui.vercel.app/components/credit-card-form)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/credit-card-form) | [📁 Code](./credit-card-form) |
+| 51 | 🎟️ **[Admit One 3D Holographic Ticket](https://flourish-ui.vercel.app/components/admit-one-3-d-holographic-ticket)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/admit-one-3-d-holographic-ticket) | [📁 Code](./admit-one-3-d-holographic-ticket) |
+| 52 | 🔥 **[Cold Flame Drift](https://flourish-ui.vercel.app/components/cold-flame-drift)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/cold-flame-drift) | [📁 Code](./cold-flame-drift) |
+| 53 | 🌊 **[Waves Shaders](https://flourish-ui.vercel.app/components/waves-shaders-homlu-ui)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/waves-shaders-homlu-ui) | [📁 Code](./waves-shaders-homlu-ui) |
+| 54 | 🪩 **[Raster Dynamics Wordmark](https://flourish-ui.vercel.app/components/raster-dynamics-wordmark)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/raster-dynamics-wordmark) | [📁 Code](./raster-dynamics-wordmark) |
+| 55 | 📁 **[Liquid Glass Folder Stack](https://flourish-ui.vercel.app/components/liquid-glass-folder-stack)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/liquid-glass-folder-stack) | [📁 Code](./liquid-glass-folder-stack) |
+| 56 | 🎨 **[Storybook Play Canvas](https://flourish-ui.vercel.app/components/storybook-play-canvas)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/storybook-play-canvas) | [📁 Code](./storybook-play-canvas) |
+| 57 | 🚫 **[No Internet Offline 404](https://flourish-ui.vercel.app/components/404-error-page-component)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/404-error-page-component) | [📁 Code](./404-error-page-component) |
+| 58 | 🎨 **[Create from the Heart](https://flourish-ui.vercel.app/components/create-from-the-heart)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/create-from-the-heart) | [📁 Code](./create-from-the-heart) |
+| 59 | 🏡 **[House Savings Goal Card](https://flourish-ui.vercel.app/components/house-savings-goal-card)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/house-savings-goal-card) | [📁 Code](./house-savings-goal-card) |
+| 60 | 🌌 **[Genesis Onboarding Card](https://flourish-ui.vercel.app/components/genesis-onboarding-card)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/genesis-onboarding-card) | [📁 Code](./genesis-onboarding-card) |
+| 61 | 🎨 **[Design with Soul](https://flourish-ui.vercel.app/components/design-with-soul)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/design-with-soul) | [📁 Code](./design-with-soul) |
 </details>
 
 ---

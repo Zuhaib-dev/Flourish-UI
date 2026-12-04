@@ -128,13 +128,13 @@ const endpoints = [
     method: 'GET',
     path: '/api/components/{slug}',
     desc: 'Fetch full metadata, dependencies, and install commands for a specific component.',
-    sample: 'https://flourish-ui.vercel.app/api/components/letters-from-the-garden',
+    sample: 'https://flourish-ui.vercel.app/api/components/habit-checklist',
   },
   {
     method: 'GET',
     path: '/api/components/{slug}/source',
     desc: 'Fetch raw TypeScript/React source code for direct injection or inspection.',
-    sample: 'https://flourish-ui.vercel.app/api/components/letters-from-the-garden/source',
+    sample: 'https://flourish-ui.vercel.app/api/components/etched-accretion/source',
   },
   {
     method: 'GET',
@@ -152,7 +152,7 @@ const endpoints = [
     method: 'GET',
     path: '/r/{slug}.json',
     desc: 'Machine-readable shadcn registry item specification consumed by `shadcn add`.',
-    sample: 'https://flourish-ui.vercel.app/r/letters-from-the-garden.json',
+    sample: 'https://flourish-ui.vercel.app/r/contour-flow.json',
   },
   {
     method: 'GET',
@@ -291,10 +291,10 @@ export default function DevelopersPage() {
 curl -s "https://flourish-ui.vercel.app/api/components?category=Interactive%20Surfaces"
 
 # 2. Get single component install commands & dependencies
-curl -s "https://flourish-ui.vercel.app/api/components/letters-from-the-garden"
+curl -s "https://flourish-ui.vercel.app/api/components/habit-checklist"
 
 # 3. Download raw TypeScript component source
-curl -s "https://flourish-ui.vercel.app/api/components/letters-from-the-garden/source"`}</code>
+curl -s "https://flourish-ui.vercel.app/api/components/etched-accretion/source"`}</code>
               </pre>
             </div>
 
@@ -346,7 +346,7 @@ const results = await mc.callTool("search_components", {
               </div>
               <pre className="dev-code-block">
                 <code>{`# Add any Flourish UI component straight into components/flourish/
-pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/letters-from-the-garden.json
+pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/contour-flow.json
 
 # Or using npx, bunx, or yarn dlx
 npx shadcn@latest add https://flourish-ui.vercel.app/r/sequel-frontier-footer.json`}</code>
