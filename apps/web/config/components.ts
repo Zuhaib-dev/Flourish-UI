@@ -28,7 +28,7 @@ export const categoryDescriptions: Record<string, string> = {
   'Dashboards & Editors': 'Practical dashboards, creative tools, and polished workflows for real product interfaces.',
   'Interactive Surfaces': 'Distinctive interactive sections and surfaces for engaging product experiences.',
 }
-export const recentlyAddedSlugs = ['fuzzfall-footer', 'guideline-fan-preloader', 'glyphwave-scramble', 'emberveil-shader', 'liquid-glass-navbar', 'product-rail-gallery', 'botanical-pixel-dispersion', 'morning-mostly-rituals', 'prismatic-liquid-shader', 'shelter-skin-team-dossier', 'swedish-candy-cart-hero', 'letters-from-the-garden', 'sequel-frontier-footer', 'design-with-soul', 'create-from-the-heart', 'house-savings-goal-card', 'genesis-onboarding-card', 'storybook-play-canvas', '404-error-page-component']
+export const recentlyAddedSlugs = ['etched-accretion', 'contour-flow', 'habit-checklist', 'chromagrid-shader', 'tear-off-calendar', 'fuzzfall-footer', 'guideline-fan-preloader', 'glyphwave-scramble', 'emberveil-shader', 'liquid-glass-navbar', 'product-rail-gallery', 'botanical-pixel-dispersion', 'morning-mostly-rituals', 'prismatic-liquid-shader', 'shelter-skin-team-dossier', 'swedish-candy-cart-hero', 'letters-from-the-garden', 'sequel-frontier-footer', 'design-with-soul', 'create-from-the-heart', 'house-savings-goal-card', 'genesis-onboarding-card', 'storybook-play-canvas', '404-error-page-component']
 
 export const components: ComponentEntry[] = [
   {
@@ -959,7 +959,57 @@ export const components: ComponentEntry[] = [
     "tone": "coral",
     "dependencies": [],
     "previewImage": "/previews/guideline-fan-preloader.webp"
+  },,
+  {
+    "slug": "habit-checklist",
+    "title": "Habit Checklist",
+    "category": "Dashboards & Editors",
+    "description": "A daily habit checklist with completion sorting, counted goals, progress tracking, and streak feedback.",
+    "tags": ["habits", "checklist", "dashboard", "motion", "typescript"],
+    "tone": "emerald",
+    "dependencies": ["clsx", "framer-motion", "lucide-react", "tailwind-merge"],
+    "previewImage": "/previews/habit-checklist.jpg",
   },
+  {
+    "slug": "chromagrid-shader",
+    "title": "Chromagrid Shader",
+    "category": "Shaders & WebGL",
+    "description": "A full-bleed WebGL dot-grid background with a cyan palette, perceptual color blending, film grain, and reduced-motion support.",
+    "tags": ["shader", "webgl", "background", "typescript"],
+    "tone": "cyan",
+    "dependencies": [],
+    "previewImage": "/previews/chromagrid-shader.jpg",
+  },
+  {
+    "slug": "tear-off-calendar",
+    "title": "Tear-Off Calendar",
+    "category": "Dashboards & Editors",
+    "description": "A paper-style monthly calendar with a draggable tear-off sheet, month navigation, date zoom, and color-coded sticky notes.",
+    "tags": ["calendar", "dashboard", "notes", "motion", "typescript"],
+    "tone": "coral",
+    "dependencies": ["@phosphor-icons/react"],
+    "previewImage": "/previews/tear-off-calendar.jpg",
+  },
+  {
+    "slug": "contour-flow",
+    "title": "Contour Flow",
+    "category": "Shaders & WebGL",
+    "description": "A procedural topographic background with pointer-driven hills and click ripples, reduced-motion support, and a Canvas 2D fallback.",
+    "tags": ["shader", "webgl", "canvas", "background", "motion", "typescript"],
+    "tone": "slate",
+    "dependencies": ["@animate-ui/react", "clsx", "motion", "tailwind-merge"],
+    "previewImage": "/previews/contour-flow.jpg",
+  },
+  {
+    "slug": "etched-accretion",
+    "title": "Etched Accretion",
+    "category": "Shaders & WebGL",
+    "description": "A procedural WebGL2 black-hole background with a tilted accretion disk, contour-cut nebula clouds, pointer parallax, and reduced-motion support.",
+    "tags": ["shader", "webgl", "background", "space", "typescript"],
+    "tone": "rose",
+    "dependencies": [],
+    "previewImage": "/previews/etched-accretion.jpg",
+  }
 ]
 
 export const getComponent = (slug: string) => components.find((component) => component.slug === slug)

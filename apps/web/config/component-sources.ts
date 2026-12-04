@@ -55,6 +55,11 @@ const sourceLoaders: Record<string, () => Promise<{ default: string }>> = {
   'velocity-spring-system': () => import('./component-sources/velocity-spring-system'),
   'voyage-planner': () => import('./component-sources/voyage-planner'),
   'waves-shaders-homlu-ui': () => import('./component-sources/waves-shaders-homlu-ui'),
+  'habit-checklist': () => import('./component-sources/habit-checklist'),
+  'chromagrid-shader': () => import('./component-sources/chromagrid-shader'),
+  'tear-off-calendar': () => import('./component-sources/tear-off-calendar'),
+  'contour-flow': () => import('./component-sources/contour-flow'),
+  'etched-accretion': () => import('./component-sources/etched-accretion'),
 }
 
 export async function getComponentSource(slug: string) {
