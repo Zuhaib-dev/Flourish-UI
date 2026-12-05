@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 import * as React from "react";
 
-type PromptMode = "search" | "think" | "canvas";
+export type OrbitPromptMode = "search" | "think" | "canvas";
 
 type ImageAttachment = {
   id: string;
@@ -27,7 +27,7 @@ type ImageAttachment = {
 };
 
 export type OrbitPromptDockProps = {
-  onSend: (message: string, files: File[], mode: PromptMode | null) => void;
+  onSend: (message: string, files: File[], mode: OrbitPromptMode | null) => void;
   isLoading?: boolean;
   disabled?: boolean;
   placeholder?: string;
@@ -43,7 +43,7 @@ function cn(...classes: Array<string | false | null | undefined>) {
 }
 
 const MODES: Array<{
-  id: PromptMode;
+  id: OrbitPromptMode;
   label: string;
   icon: typeof Globe2;
   activeClass: string;
@@ -114,14 +114,12 @@ export function OrbitPromptDock({
   }, [attachments.length]);
 
   const removeAttachment = (id: string) => {
-    setAttachments((current) => {
-      const removed = current.find((item) => item.id === id);
-      if (removed) {
-        URL.revokeObjectURL(removed.previewUrl);
-        attachmentUrls.current.delete(removed.previewUrl);
-      }
-      return current.filter((item) => item.id !== id);
-    });
+    const removed = attachments.find((item) => item.id === id);
+    if (removed) {
+      URL.revokeObjectURL(removed.previewUrl);
+      attachmentUrls.current.delete(removed.previewUrl);
+    }
+    setAttachments((current) => current.filter((item) => item.id !== id));
     if (preview?.id === id) setPreview(null);
   };
 
@@ -337,7 +335,7 @@ export function OrbitPromptDock({
 
       <Dialog.Root open={preview !== null} onOpenChange={(open) => !open && setPreview(null)}>
         <Dialog.Portal>
-          <Dialog.Overlay className="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm data-[state=open]:animate-in data-[state=closed]:animate-out" />
+          <Dialog.Overlay className="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm" />
           <Dialog.Content className="fixed left-1/2 top-1/2 z-50 w-[min(92vw,900px)] -translate-x-1/2 -translate-y-1/2 rounded-2xl border border-white/10 bg-[#17191e] p-3 shadow-2xl focus:outline-none">
             <Dialog.Title className="sr-only">Image attachment preview</Dialog.Title>
             {preview && <img src={preview.previewUrl} alt={preview.file.name} className="mx-auto max-h-[78vh] max-w-full rounded-xl object-contain" />}

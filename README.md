@@ -31,6 +31,13 @@
 
 ## 🆕 Recently added components
 
+### 🪐 [Orbit Prompt Dock](./orbit-prompt-dock)
+A responsive AI chat composer with prompt modes, image attachments, drag-and-drop, paste support, and keyboard-friendly submission. This standalone project is not in the website catalog yet.
+
+[📁 Component source and setup](./orbit-prompt-dock)
+
+---
+
 ### 🕳️ [Etched Accretion](./etched-accretion)
 A procedural WebGL2 black-hole hero background with a crimson accretion disk, nebula contours, pointer parallax, and a reduced-motion still frame. [View the component page](https://flourish-ui.vercel.app/components/etched-accretion) or open its [live preview](https://flourish-ui.vercel.app/previews/etched-accretion).
 
