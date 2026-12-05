@@ -6,7 +6,6 @@ import {
   ArrowUp,
   Brain,
   Check,
-  FileImage,
   FolderCode,
   Globe2,
   ImagePlus,
@@ -185,6 +184,7 @@ export function OrbitPromptDock({
             disabled={busy}
             placeholder={placeholder}
             aria-label="Message"
+            aria-describedby="orbit-prompt-dock-hint"
             className="block max-h-48 min-h-12 w-full resize-none overflow-y-auto bg-transparent px-1 py-2 text-[15px] leading-6 text-white outline-none placeholder:text-white/35 disabled:cursor-not-allowed disabled:opacity-50 [scrollbar-color:#555_transparent] [scrollbar-width:thin]"
             onChange={(event) => setValue(event.target.value)}
             onPaste={(event) => {
@@ -328,10 +328,7 @@ export function OrbitPromptDock({
           </div>
         </div>
       </div>
-      <div className="flex items-center justify-between px-2 pt-2 text-[10px] text-white/35 sm:text-[11px]">
-        <span>Shift + Enter for a new line</span>
-        <span className="inline-flex items-center gap-1.5"><FileImage size={12} aria-hidden="true" /> Up to 4 images · 10 MB each</span>
-      </div>
+      <p className="sr-only" id="orbit-prompt-dock-hint">Press Enter to send and Shift plus Enter for a new line. Attach up to four images, up to 10 MB each.</p>
 
       <Dialog.Root open={preview !== null} onOpenChange={(open) => !open && setPreview(null)}>
         <Dialog.Portal>

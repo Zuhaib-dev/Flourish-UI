@@ -4,6 +4,7 @@ import "./globals.css";
 const title = "Orbit Prompt Dock | React AI Chat Composer";
 const description = "A responsive React prompt composer with image attachments, search, reasoning and canvas modes, keyboard submission, and accessible image previews.";
 const canonicalPath = "/components/orbit-prompt-dock";
+const previewImage = "https://raw.githubusercontent.com/Zuhaib-dev/Flourish-UI/main/orbit-prompt-dock/public/Preview.png";
 const repository = "https://github.com/Zuhaib-dev/Flourish-UI/tree/main/orbit-prompt-dock";
 
 export const metadata: Metadata = {
@@ -16,8 +17,8 @@ export const metadata: Metadata = {
   publisher: "Flourish UI",
   category: "Interactive Surfaces",
   alternates: { canonical: canonicalPath },
-  openGraph: { title, description, url: canonicalPath, siteName: "Flourish UI", locale: "en_US", type: "website" },
-  twitter: { card: "summary", title, description, creator: "@xuhaib_x9" },
+  openGraph: { title, description, url: canonicalPath, siteName: "Flourish UI", locale: "en_US", type: "website", images: [{ url: previewImage, alt: "Orbit Prompt Dock centered on a soft pastel gradient with image and prompt mode actions" }] },
+  twitter: { card: "summary_large_image", title, description, creator: "@xuhaib_x9", images: [previewImage] },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
 };
 
@@ -30,6 +31,7 @@ const jsonLd = {
   description,
   programmingLanguage: "TypeScript, React",
   codeRepository: repository,
+  image: previewImage,
   author: { "@type": "Person", name: "Zuhaib Rashid", url: "https://www.zuhaibrashid.com" },
 };
 

@@ -34,6 +34,10 @@
 ### 🪐 [Orbit Prompt Dock](./orbit-prompt-dock)
 A responsive AI chat composer with prompt modes, image attachments, drag-and-drop, paste support, and keyboard-friendly submission. This standalone project is not in the website catalog yet.
 
+<div align="center">
+  <img src="./orbit-prompt-dock/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Orbit Prompt Dock centered on a soft pastel gradient with image attachment and prompt mode actions" />
+</div>
+
 [📁 Component source and setup](./orbit-prompt-dock)
 
 ---

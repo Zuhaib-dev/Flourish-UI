@@ -8,6 +8,12 @@ Orbit Prompt Dock is a flexible message composer for AI chat interfaces. It comb
 
 This is a standalone component project. Its prepared canonical path is `/components/orbit-prompt-dock`; the component website catalog and route are intentionally not added yet.
 
+## Preview
+
+<div align="center">
+  <img src="./public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Orbit Prompt Dock centered on a soft pastel gradient with image attachment and prompt mode actions" />
+</div>
+
 ## Quick start
 
 ```bash
@@ -61,4 +67,4 @@ export function ChatComposer() {
 
 ## SEO and metadata
 
-The standalone Next.js app defines a descriptive title, summary, keywords, canonical path, Open Graph and X card metadata, and `SoftwareSourceCode` JSON-LD. Social preview imagery can be added after the project preview image is supplied. Website catalog metadata remains pending by design.
+The standalone Next.js app defines a descriptive title, summary, keywords, canonical path, Open Graph and X card metadata, and `SoftwareSourceCode` JSON-LD. The social cards reference `public/Preview.png`. Website catalog metadata remains pending by design.
