@@ -1,0 +1,36 @@
+{
+  "name": "orbit-prompt-dock",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A responsive React prompt composer with image attachments and selectable prompt modes.",
+  "author": {
+    "name": "Zuhaib Rashid",
+    "email": "zuhaibrashid01@gmail.com",
+    "url": "https://www.zuhaibrashid.com"
+  },
+  "packageManager": "pnpm@12.6.0",
+  "keywords": ["react", "nextjs", "typescript", "ai-chat", "prompt-input", "chat-composer", "image-attachments"],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.1.15",
+    "framer-motion": "^14.1.0",
+    "lucide-react": "^1.16.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "homepage": "https://flourish-ui.vercel.app/components/orbit-prompt-dock"
+}

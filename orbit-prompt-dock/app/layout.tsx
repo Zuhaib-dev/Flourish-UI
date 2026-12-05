@@ -1,0 +1,43 @@
+import type { Metadata, Viewport } from "next";
+import "./globals.css";
+
+const title = "Orbit Prompt Dock | React AI Chat Composer";
+const description = "A responsive React prompt composer with image attachments, search, reasoning and canvas modes, keyboard submission, and accessible image previews.";
+const canonicalPath = "/components/orbit-prompt-dock";
+const repository = "https://github.com/Zuhaib-dev/Flourish-UI/tree/main/orbit-prompt-dock";
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://flourish-ui.vercel.app"),
+  title,
+  description,
+  keywords: ["Orbit Prompt Dock", "React AI chat composer", "prompt input component", "image attachments", "chat input UI", "Flourish UI"],
+  authors: [{ name: "Zuhaib Rashid", url: "https://www.zuhaibrashid.com" }],
+  creator: "Zuhaib Rashid",
+  publisher: "Flourish UI",
+  category: "Interactive Surfaces",
+  alternates: { canonical: canonicalPath },
+  openGraph: { title, description, url: canonicalPath, siteName: "Flourish UI", locale: "en_US", type: "website" },
+  twitter: { card: "summary", title, description, creator: "@xuhaib_x9" },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
+};
+
+export const viewport: Viewport = { themeColor: "#101116", colorScheme: "dark" };
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  name: "Orbit Prompt Dock",
+  description,
+  programmingLanguage: "TypeScript, React",
+  codeRepository: repository,
+  author: { "@type": "Person", name: "Zuhaib Rashid", url: "https://www.zuhaibrashid.com" },
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="en">
+      <head><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} /></head>
+      <body>{children}</body>
+    </html>
+  );
+}
