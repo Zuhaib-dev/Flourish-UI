@@ -63,7 +63,7 @@ export function OrbitPromptDock({
   onVoiceInput,
 }: OrbitPromptDockProps) {
   const [value, setValue] = React.useState("");
-  const [mode, setMode] = React.useState<PromptMode | null>(null);
+  const [mode, setMode] = React.useState<OrbitPromptMode | null>(null);
   const [attachments, setAttachments] = React.useState<ImageAttachment[]>([]);
   const [preview, setPreview] = React.useState<ImageAttachment | null>(null);
   const [error, setError] = React.useState("");
