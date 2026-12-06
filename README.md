@@ -31,6 +31,17 @@
 
 ## 🆕 Recently added components
 
+### ✨ [Luster Shining Text](./luster-shining-text)
+A minimalist React shining text component with a continuous specular gradient sweep built with Motion and Tailwind CSS for AI thinking states and loading indicators. This standalone project is not in the website catalog yet.
+
+<div align="center">
+  <img src="./luster-shining-text/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Luster Shining Text rendering a specular gradient sweep across status text on a dark canvas" />
+</div>
+
+[📁 Component source and setup](./luster-shining-text)
+
+---
+
 ### 🪐 [Orbit Prompt Dock](./orbit-prompt-dock)
 A responsive AI chat composer with prompt modes, image attachments, drag-and-drop, paste support, and keyboard-friendly submission. This standalone project is not in the website catalog yet.
 
