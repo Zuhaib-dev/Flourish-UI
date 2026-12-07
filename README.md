@@ -31,6 +31,17 @@
 
 ## 🆕 Recently added components
 
+### 🪐 [Kepler Belt Planet](./kepler-belt-planet)
+A monochrome stippled Three.js cratered planet with Keplerian orbiting asteroids, belt shadows, drag-and-throw rock physics, and shatterable hero typography. This standalone project is not in the website catalog yet.
+
+<div align="center">
+  <img src="./kepler-belt-planet/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Kepler Belt Planet rendered in monochrome dithered stipple with a tilted orbiting asteroid ring" />
+</div>
+
+[📁 Component source and setup](./kepler-belt-planet)
+
+---
+
 ### ✨ [Luster Shining Text](./luster-shining-text)
 A minimalist React shining text component with a continuous specular gradient sweep built with Motion and Tailwind CSS for AI thinking states and loading indicators. This standalone project is not in the website catalog yet.
 
