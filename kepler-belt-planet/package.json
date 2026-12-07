@@ -1,0 +1,46 @@
+{
+  "name": "kepler-belt-planet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A monochrome stippled Three.js cratered planet with Keplerian orbiting asteroids, rock dragging and throwing, and shatterable hero typography.",
+  "author": {
+    "name": "Zuhaib Rashid",
+    "email": "zuhaibrashid01@gmail.com",
+    "url": "https://www.zuhaibrashid.com"
+  },
+  "packageManager": "pnpm@12.6.0",
+  "keywords": [
+    "react",
+    "nextjs",
+    "typescript",
+    "threejs",
+    "webgl",
+    "asteroid-belt",
+    "stipple",
+    "dither",
+    "planet",
+    "interactive-hero"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.187.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "homepage": "https://flourish-ui.vercel.app/components/kepler-belt-planet"
+}
