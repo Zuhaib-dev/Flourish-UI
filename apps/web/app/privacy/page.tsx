@@ -4,7 +4,7 @@ import { ArrowRight, ArrowUpRight, CheckCircle2, Lock, ShieldCheck, Terminal } f
 export const metadata: Metadata = {
   title: 'Privacy Policy and Data Practices',
   description:
-    'Flourish UI privacy policy. Zero tracking cookies, zero runtime telemetry, and complete privacy for developers and end-users. Read our transparent data ethics.',
+    'Flourish UI privacy policy. Installed components include no trackers or runtime telemetry. The showcase site uses Vercel Web Analytics and Microsoft Clarity.',
   keywords: [
     'Flourish UI privacy policy',
     'zero tracking React components',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     type: 'website',
     title: 'Privacy Policy & Data Ethics — Flourish UI',
     description:
-      'Flourish UI privacy policy. Zero tracking cookies, zero runtime telemetry, and complete user respect. Read our transparent data practices.',
+      'Installed components include no trackers. The showcase site uses Vercel Web Analytics and Microsoft Clarity.',
     url: 'https://flourish-ui.vercel.app/privacy',
     siteName: 'Flourish UI',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Flourish UI Privacy Policy' }],
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Privacy Policy & Data Ethics — Flourish UI',
     description:
-      'Zero tracking cookies, zero runtime telemetry, and complete user privacy. Read our transparent data ethics.',
+      'Installed components include no trackers. The showcase site uses Vercel Web Analytics and Microsoft Clarity.',
     creator: '@xuhaibx9',
     images: ['/og-image.png'],
   },
@@ -48,7 +48,7 @@ const jsonLd = {
       publisher: { '@id': 'https://flourish-ui.vercel.app/#organization' },
       isPartOf: { '@id': 'https://flourish-ui.vercel.app/#website' },
       datePublished: '2026-10-01',
-      dateModified: '2026-10-15',
+      dateModified: '2026-12-08',
     },
     {
       '@type': 'BreadcrumbList',
@@ -123,9 +123,9 @@ export default function PrivacyPage() {
               <em>Data Ethics.</em>
             </h1>
             <p style={{ maxWidth: '100%', fontSize: 16, lineHeight: 1.8 }}>
-              Effective Date: October 2026 · Last Updated: October 15, 2026.
-              Flourish UI is built on a simple foundation of respect: we do not collect personal data,
-              sell information, or inject tracking beacons into open-source code.
+              Effective Date: October 2026 · Last Updated: December 8, 2026.
+              Flourish UI is built on a simple foundation of respect: we do not sell information,
+              and the components you copy or install contain no tracking beacons.
             </p>
           </div>
         </section>
@@ -134,7 +134,7 @@ export default function PrivacyPage() {
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 16, margin: '16px 0 36px' }}>
           <div style={{ padding: 18, background: '#faf9f5', border: '1px solid var(--line)', borderRadius: 8, display: 'flex', gap: 12, alignItems: 'center' }}>
             <ShieldCheck size={20} style={{ color: 'var(--orange)', flexShrink: 0 }} />
-            <span style={{ fontSize: 13, fontWeight: 600, color: 'var(--ink)' }}>0 Tracking Cookies</span>
+            <span style={{ fontSize: 13, fontWeight: 600, color: 'var(--ink)' }}>Tracker-free components</span>
           </div>
           <div style={{ padding: 18, background: '#faf9f5', border: '1px solid var(--line)', borderRadius: 8, display: 'flex', gap: 12, alignItems: 'center' }}>
             <Lock size={20} style={{ color: 'var(--orange)', flexShrink: 0 }} />
@@ -157,9 +157,19 @@ export default function PrivacyPage() {
 
           <h2 style={{ font: '500 22px Georgia, serif', color: 'var(--ink)', margin: '28px 0 12px' }}>2. Website Analytics &amp; Cookies</h2>
           <p style={{ marginBottom: 16 }}>
-            The public showcase website (flourish-ui.vercel.app) uses lightweight, privacy-friendly Vercel Web Analytics in production.
-            This analytics layer is completely cookie-less, does not store or process IP addresses, and does not track personal identifying information (PII).
-            Its sole function is measuring aggregate site performance, such as overall page views and browser errors, to maintain site uptime.
+            The public showcase website (flourish-ui.vercel.app) uses two analytics tools in production. Neither is included in the components you copy or install.
+          </p>
+          <p style={{ marginBottom: 16 }}>
+            Vercel Web Analytics is cookie-less. It does not store or process IP addresses and does not track personal identifying information.
+            It measures aggregate page views and browser errors so the site can stay up.
+          </p>
+          <p style={{ marginBottom: 16 }}>
+            Microsoft Clarity records how people use the showcase site: pages viewed, clicks, scrolling, and session replays.
+            Clarity sets cookies, including <code>_clck</code> and <code>_clsk</code>, and receives page content with its default masking, so text typed into form fields is hidden in recordings.
+            Client-side navigations are labeled with the current path and page title so sessions in Clarity match the page someone actually viewed.
+            Preview iframes do not load Clarity, so a component preview is not recorded as a separate visit.
+            Microsoft describes how Clarity processes this data in its{' '}
+            <a href="https://privacy.microsoft.com/privacystatement" style={{ color: 'var(--orange)', fontWeight: 600 }}>privacy statement</a>.
           </p>
 
           <h2 style={{ font: '500 22px Georgia, serif', color: 'var(--ink)', margin: '28px 0 12px' }}>3. Public API &amp; Agent Machine Endpoints</h2>

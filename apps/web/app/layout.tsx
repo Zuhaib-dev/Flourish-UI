@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Cormorant_Garamond, Playfair_Display, Plus_Jakarta_Sans } from 'next/font/google'
+import MicrosoftClarity from './microsoft-clarity'
 import WebMcpProvider from './webmcp-provider'
 import { stats } from '@/config/components'
 import './globals.css'
@@ -248,6 +249,7 @@ export default function RootLayout({
         <WebMcpProvider />
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
+        {process.env.NODE_ENV === 'production' && <MicrosoftClarity />}
       </body>
     </html>
   )
