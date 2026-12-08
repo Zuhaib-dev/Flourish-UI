@@ -249,7 +249,7 @@ export default function RootLayout({
         <WebMcpProvider />
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
-        {process.env.NODE_ENV === 'production' && <MicrosoftClarity />}
+        <MicrosoftClarity />
       </body>
     </html>
   )

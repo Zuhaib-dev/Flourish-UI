@@ -34,12 +34,13 @@ export default function MicrosoftClarity() {
   useEffect(() => {
     if (!enabled) return
 
-    if (tagCurrentPage()) return
-
     let attempts = 0
+    let taggedAt = -1
     const timer = window.setInterval(() => {
       attempts += 1
-      if (tagCurrentPage() || attempts >= 40) window.clearInterval(timer)
+      if (tagCurrentPage() && taggedAt < 0) taggedAt = attempts
+      const titleSettled = taggedAt >= 0 && attempts >= taggedAt + 4
+      if (titleSettled || attempts >= 40) window.clearInterval(timer)
     }, 250)
 
     return () => window.clearInterval(timer)
