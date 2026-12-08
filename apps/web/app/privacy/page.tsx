@@ -165,9 +165,9 @@ export default function PrivacyPage() {
           </p>
           <p style={{ marginBottom: 16 }}>
             Microsoft Clarity records how people use the showcase site: pages viewed, clicks, scrolling, and session replays.
-            Clarity sets cookies, including <code>_clck</code> and <code>_clsk</code>, and receives page content with its default masking, so text typed into form fields is hidden in recordings.
-            Client-side navigations are labeled with the current path and page title so sessions in Clarity match the page someone actually viewed.
-            Preview iframes do not load Clarity, so a component preview is not recorded as a separate visit.
+            Clarity sets cookies, including <code>_clck</code> and <code>_clsk</code>. What page text appears in a recording depends on the masking mode set in the Clarity project.
+            Each client-side navigation is labeled with the current path and page title so a session lists the page someone actually viewed.
+            Preview iframes do not load Clarity, so a component preview inside the catalog is not recorded as its own visit.
             Microsoft describes how Clarity processes this data in its{' '}
             <a href="https://privacy.microsoft.com/privacystatement" style={{ color: 'var(--orange)', fontWeight: 600 }}>privacy statement</a>.
           </p>
