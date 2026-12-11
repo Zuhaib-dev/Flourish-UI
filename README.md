@@ -31,6 +31,17 @@
 
 ## 🆕 Recently added components
 
+### 🎵 [Ditherwave Music Player](./ditherwave-music-player)
+An interactive WebGL Bayer-dithered React music player with live 24-band spectrum equalizer dots, morphing play/pause controls, and squircle framing. This standalone project is not in the website catalog yet.
+
+<div align="center">
+  <img src="./ditherwave-music-player/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Ditherwave Music Player card with Bayer-dithered artwork backdrop and dot spectrum progress bar" />
+</div>
+
+[📁 Component source and setup](./ditherwave-music-player)
+
+---
+
 ### 🪐 [Kepler Belt Planet](./kepler-belt-planet)
 A monochrome stippled Three.js cratered planet with Keplerian orbiting asteroids, belt shadows, drag-and-throw rock physics, and shatterable hero typography. This standalone project is not in the website catalog yet.
 
