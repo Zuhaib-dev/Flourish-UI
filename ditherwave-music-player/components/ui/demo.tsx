@@ -18,7 +18,7 @@ const tracks: MusicTrack[] = [
     src: STARBOY_AUDIO,
     title: "Starboy",
     artist: "The Weeknd",
-    artwork: "",
+    artwork: "/album%20img.webp",
   },
 ];
 
