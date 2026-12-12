@@ -1,18 +1,10 @@
 'use client'
 
+import { areUiSoundsEnabled } from './ui-sound-preferences'
+
 export type UiSound = 'open' | 'close' | 'copy' | 'save' | 'unsave' | 'tab' | 'toggle' | 'preview' | 'filter'
 
-const preferenceKey = 'flourish:ui-sounds'
 let audioContext: AudioContext | null = null
-
-export function areUiSoundsEnabled() {
-  if (typeof window === 'undefined') return false
-  try {
-    return window.localStorage.getItem(preferenceKey) !== 'off'
-  } catch {
-    return true
-  }
-}
 
 export function playUiSound(sound: UiSound) {
   if (!areUiSoundsEnabled()) return

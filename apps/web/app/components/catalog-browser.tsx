@@ -18,7 +18,7 @@ import {
   X,
 } from 'lucide-react'
 import { categories, components, installCommand, recentlyAddedSlugs, stats } from '@/config/components'
-import { playUiSound } from '../ui-sounds'
+import { playUiSound } from '../ui-sounds-lazy'
 
 const INITIAL_BATCH = 18
 const BATCH_INCREMENT = 18

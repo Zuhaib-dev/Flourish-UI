@@ -5,7 +5,7 @@ import { createPortal } from 'react-dom'
 import Image from 'next/image'
 import { Check, Command, Copy, Search, X, ArrowUpRight } from 'lucide-react'
 import { installCommand, type ComponentEntry } from '@/config/components'
-import { playUiSound } from './ui-sounds'
+import { playUiSound } from './ui-sounds-lazy'
 
 export function HomeSearch({ items }: { items: ComponentEntry[] }) {
   const [query, setQuery] = useState('')

@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from 'react'
 import { Volume2, VolumeX } from 'lucide-react'
-import { areUiSoundsEnabled, playUiSound } from './ui-sounds'
+import { areUiSoundsEnabled } from './ui-sound-preferences'
+import { playUiSound } from './ui-sounds-lazy'
 
 export default function SoundToggle() {
   const [enabled, setEnabled] = useState(true)

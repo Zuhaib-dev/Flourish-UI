@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Check, ChevronDown, Clipboard, Code2, Copy, Terminal } from 'lucide-react'
 import type { ComponentEntry } from '@/config/components'
-import { playUiSound } from '@/app/ui-sounds'
+import { playUiSound } from '@/app/ui-sounds-lazy'
 
 type PackageManager = 'pnpm' | 'npm' | 'bun' | 'yarn'
 

@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { Check, Copy, Play, Terminal, Loader2 } from 'lucide-react'
-import { playUiSound } from '@/app/ui-sounds'
+import { playUiSound } from '@/app/ui-sounds-lazy'
 
 const endpoints = [
   {

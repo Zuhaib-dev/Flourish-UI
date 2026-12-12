@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { Check, Copy, Terminal } from 'lucide-react'
-import { playUiSound } from '@/app/ui-sounds'
+import { playUiSound } from '@/app/ui-sounds-lazy'
 
 const commands = {
   pnpm: 'pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/<component>.json',
