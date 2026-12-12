@@ -562,7 +562,7 @@ No. Installing via `shadcn` CLI copies the clean TypeScript/React source code di
 - **Tags**: shader, webgl, background, space, typescript
 - **Dependencies**: `None`
 - **Component URL**: https://flourish-ui.vercel.app/components/etched-accretion
-- **Preview**: https://flourish-ui.vercel.app/previews/etched-accretion.jpg
+- **Preview**: https://flourish-ui.vercel.app/previews/etched-accretion.webp
 - **Install Command**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/etched-accretion.json`
 - **Source Code API**: `https://flourish-ui.vercel.app/api/components/etched-accretion/source`
 
@@ -573,7 +573,7 @@ No. Installing via `shadcn` CLI copies the clean TypeScript/React source code di
 - **Tags**: shader, webgl, canvas, background, motion, typescript
 - **Dependencies**: `@animate-ui/react`, `clsx`, `motion`, `tailwind-merge`
 - **Component URL**: https://flourish-ui.vercel.app/components/contour-flow
-- **Preview**: https://flourish-ui.vercel.app/previews/contour-flow.jpg
+- **Preview**: https://flourish-ui.vercel.app/previews/contour-flow.webp
 - **Install Command**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/contour-flow.json`
 - **Source Code API**: `https://flourish-ui.vercel.app/api/components/contour-flow/source`
 
@@ -595,7 +595,7 @@ No. Installing via `shadcn` CLI copies the clean TypeScript/React source code di
 - **Tags**: shader, webgl, background, typescript
 - **Dependencies**: `None`
 - **Component URL**: https://flourish-ui.vercel.app/components/chromagrid-shader
-- **Preview**: https://flourish-ui.vercel.app/previews/chromagrid-shader.jpg
+- **Preview**: https://flourish-ui.vercel.app/previews/chromagrid-shader.webp
 - **Install Command**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/chromagrid-shader.json`
 - **Source Code API**: `https://flourish-ui.vercel.app/api/components/chromagrid-shader/source`
 

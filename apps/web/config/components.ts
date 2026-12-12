@@ -634,7 +634,7 @@ export const components: ComponentEntry[] = [
       "framer-motion",
       "lucide-react"
     ],
-    "previewImage": "/previews/voyage-planner.jpeg"
+    "previewImage": "/previews/voyage-planner.webp"
   },
   {
     "slug": "waves-shaders-homlu-ui",
@@ -669,7 +669,7 @@ export const components: ComponentEntry[] = [
       "clsx",
       "tailwind-merge"
     ],
-    "previewImage": "/previews/404-error-page-component.png"
+    "previewImage": "/previews/404-error-page-component.webp"
   },
   {
     "slug": "create-from-the-heart",
@@ -689,7 +689,7 @@ export const components: ComponentEntry[] = [
       "clsx",
       "tailwind-merge"
     ],
-    "previewImage": "/previews/create-from-the-heart.png"
+    "previewImage": "/previews/create-from-the-heart.webp"
   },
   {
     "slug": "design-with-soul",
@@ -709,7 +709,7 @@ export const components: ComponentEntry[] = [
       "clsx",
       "tailwind-merge"
     ],
-    "previewImage": "/previews/design-with-soul.png"
+    "previewImage": "/previews/design-with-soul.webp"
   },
   {
     "slug": "genesis-onboarding-card",
@@ -729,7 +729,7 @@ export const components: ComponentEntry[] = [
       "clsx",
       "tailwind-merge"
     ],
-    "previewImage": "/previews/genesis-onboarding-card.png"
+    "previewImage": "/previews/genesis-onboarding-card.webp"
   },
   {
     "slug": "house-savings-goal-card",
@@ -749,7 +749,7 @@ export const components: ComponentEntry[] = [
       "clsx",
       "tailwind-merge"
     ],
-    "previewImage": "/previews/house-savings-goal-card.png"
+    "previewImage": "/previews/house-savings-goal-card.webp"
   },
   {
     "slug": "storybook-play-canvas",
@@ -826,7 +826,7 @@ export const components: ComponentEntry[] = [
       "framer-motion",
       "lucide-react"
     ],
-    "previewImage": "/previews/botanical-pixel-dispersion.png"
+    "previewImage": "/previews/botanical-pixel-dispersion.webp"
   },
   {
     "slug": "morning-mostly-rituals",
@@ -846,7 +846,7 @@ export const components: ComponentEntry[] = [
       "framer-motion",
       "lucide-react"
     ],
-    "previewImage": "/previews/morning-mostly-rituals.png"
+    "previewImage": "/previews/morning-mostly-rituals.webp"
   },
   {
     "slug": "prismatic-liquid-shader",
@@ -866,7 +866,7 @@ export const components: ComponentEntry[] = [
       "framer-motion",
       "lucide-react"
     ],
-    "previewImage": "/previews/prismatic-liquid-shader.png"
+    "previewImage": "/previews/prismatic-liquid-shader.webp"
   },
   {
     "slug": "shelter-skin-team-dossier",
@@ -886,7 +886,7 @@ export const components: ComponentEntry[] = [
       "framer-motion",
       "lucide-react"
     ],
-    "previewImage": "/previews/shelter-skin-team-dossier.png"
+    "previewImage": "/previews/shelter-skin-team-dossier.webp"
   },
   {
     "slug": "swedish-candy-cart-hero",
@@ -906,7 +906,7 @@ export const components: ComponentEntry[] = [
       "framer-motion",
       "lucide-react"
     ],
-    "previewImage": "/previews/swedish-candy-cart-hero.png"
+    "previewImage": "/previews/swedish-candy-cart-hero.webp"
   },
   {
     "slug": "liquid-glass-navbar",
@@ -978,7 +978,7 @@ export const components: ComponentEntry[] = [
     "tags": ["shader", "webgl", "background", "typescript"],
     "tone": "cyan",
     "dependencies": [],
-    "previewImage": "/previews/chromagrid-shader.jpg",
+    "previewImage": "/previews/chromagrid-shader.webp",
   },
   {
     "slug": "tear-off-calendar",
@@ -998,7 +998,7 @@ export const components: ComponentEntry[] = [
     "tags": ["shader", "webgl", "canvas", "background", "motion", "typescript"],
     "tone": "slate",
     "dependencies": ["@animate-ui/react", "clsx", "motion", "tailwind-merge"],
-    "previewImage": "/previews/contour-flow.jpg",
+    "previewImage": "/previews/contour-flow.webp",
   },
   {
     "slug": "etched-accretion",
@@ -1008,7 +1008,7 @@ export const components: ComponentEntry[] = [
     "tags": ["shader", "webgl", "background", "space", "typescript"],
     "tone": "rose",
     "dependencies": [],
-    "previewImage": "/previews/etched-accretion.jpg",
+    "previewImage": "/previews/etched-accretion.webp",
   }
 ]
 
