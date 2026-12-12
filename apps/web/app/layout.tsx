@@ -12,6 +12,7 @@ const cormorantGaramond = Cormorant_Garamond({
   style: ['normal', 'italic'],
   variable: '--font-cormorant',
   display: 'swap',
+  preload: false,
 })
 
 const playfairDisplay = Playfair_Display({
@@ -20,6 +21,7 @@ const playfairDisplay = Playfair_Display({
   style: ['normal', 'italic'],
   variable: '--font-playfair',
   display: 'swap',
+  preload: false,
 })
 
 const plusJakartaSans = Plus_Jakarta_Sans({
