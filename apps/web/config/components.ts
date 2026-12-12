@@ -28,7 +28,7 @@ export const categoryDescriptions: Record<string, string> = {
   'Dashboards & Editors': 'Practical dashboards, creative tools, and polished workflows for real product interfaces.',
   'Interactive Surfaces': 'Distinctive interactive sections and surfaces for engaging product experiences.',
 }
-export const recentlyAddedSlugs = ['etched-accretion', 'contour-flow', 'habit-checklist', 'chromagrid-shader', 'tear-off-calendar', 'fuzzfall-footer', 'guideline-fan-preloader', 'glyphwave-scramble', 'emberveil-shader', 'liquid-glass-navbar', 'product-rail-gallery', 'botanical-pixel-dispersion', 'morning-mostly-rituals', 'prismatic-liquid-shader', 'shelter-skin-team-dossier', 'swedish-candy-cart-hero', 'letters-from-the-garden', 'sequel-frontier-footer', 'design-with-soul', 'create-from-the-heart', 'house-savings-goal-card', 'genesis-onboarding-card', 'storybook-play-canvas', '404-error-page-component']
+export const recentlyAddedSlugs = ['orbit-prompt-dock', 'luster-shining-text', 'kepler-belt-planet', 'ditherwave-music-player', 'etched-accretion', 'contour-flow', 'habit-checklist', 'chromagrid-shader', 'tear-off-calendar', 'fuzzfall-footer', 'guideline-fan-preloader', 'glyphwave-scramble', 'emberveil-shader', 'liquid-glass-navbar', 'product-rail-gallery', 'botanical-pixel-dispersion', 'morning-mostly-rituals', 'prismatic-liquid-shader', 'shelter-skin-team-dossier', 'swedish-candy-cart-hero', 'letters-from-the-garden', 'sequel-frontier-footer', 'design-with-soul', 'create-from-the-heart', 'house-savings-goal-card', 'genesis-onboarding-card', 'storybook-play-canvas', '404-error-page-component']
 
 export const components: ComponentEntry[] = [
   {
@@ -1009,7 +1009,47 @@ export const components: ComponentEntry[] = [
     "tone": "rose",
     "dependencies": [],
     "previewImage": "/previews/etched-accretion.webp",
-  }
+  },
+  {
+    "slug": "ditherwave-music-player",
+    "title": "Ditherwave Music Player",
+    "category": "Shaders & WebGL",
+    "description": "A React music player with a Bayer-dithered WebGL surface, animated spectrum dots, and morphing playback controls.",
+    "tags": ["audio", "webgl", "shaders", "music-player", "motion", "typescript"],
+    "tone": "slate",
+    "dependencies": ["motion"],
+    "previewImage": "/previews/ditherwave-music-player.webp",
+  },
+  {
+    "slug": "kepler-belt-planet",
+    "title": "Kepler Belt Planet",
+    "category": "Shaders & WebGL",
+    "description": "A Three.js planet visual with a cratered surface and a tilted asteroid belt that responds to pointer drag and motion preferences.",
+    "tags": ["threejs", "webgl", "3d", "space", "motion", "typescript"],
+    "tone": "slate",
+    "dependencies": ["three"],
+    "previewImage": "/previews/kepler-belt-planet.webp",
+  },
+  {
+    "slug": "luster-shining-text",
+    "title": "Luster Shining Text",
+    "category": "Motion & Physics",
+    "description": "A lightweight animated text shimmer for loading, thinking, and other in-progress interface states.",
+    "tags": ["motion", "typography", "loading", "text-animation", "typescript"],
+    "tone": "violet",
+    "dependencies": ["motion"],
+    "previewImage": "/previews/luster-shining-text.webp",
+  },
+  {
+    "slug": "orbit-prompt-dock",
+    "title": "Orbit Prompt Dock",
+    "category": "Interactive Surfaces",
+    "description": "An interactive prompt composer with Search, Think, and Canvas modes, image attachments, and a compact dock layout.",
+    "tags": ["prompt", "ai", "composer", "dialog", "attachments", "typescript"],
+    "tone": "rose",
+    "dependencies": ["@radix-ui/react-dialog", "framer-motion", "lucide-react"],
+    "previewImage": "/previews/orbit-prompt-dock.webp",
+  },
 ]
 
 export const getComponent = (slug: string) => components.find((component) => component.slug === slug)

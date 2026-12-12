@@ -128,13 +128,13 @@ const endpoints = [
     method: 'GET',
     path: '/api/components/{slug}',
     desc: 'Fetch full metadata, dependencies, and install commands for a specific component.',
-    sample: 'https://flourish-ui.vercel.app/api/components/habit-checklist',
+    sample: 'https://flourish-ui.vercel.app/api/components/orbit-prompt-dock',
   },
   {
     method: 'GET',
     path: '/api/components/{slug}/source',
     desc: 'Fetch raw TypeScript/React source code for direct injection or inspection.',
-    sample: 'https://flourish-ui.vercel.app/api/components/etched-accretion/source',
+    sample: 'https://flourish-ui.vercel.app/api/components/kepler-belt-planet/source',
   },
   {
     method: 'GET',
@@ -291,10 +291,10 @@ export default function DevelopersPage() {
 curl -s "https://flourish-ui.vercel.app/api/components?category=Interactive%20Surfaces"
 
 # 2. Get single component install commands & dependencies
-curl -s "https://flourish-ui.vercel.app/api/components/habit-checklist"
+curl -s "https://flourish-ui.vercel.app/api/components/orbit-prompt-dock"
 
 # 3. Download raw TypeScript component source
-curl -s "https://flourish-ui.vercel.app/api/components/etched-accretion/source"`}</code>
+curl -s "https://flourish-ui.vercel.app/api/components/kepler-belt-planet/source"`}</code>
               </pre>
             </div>
 

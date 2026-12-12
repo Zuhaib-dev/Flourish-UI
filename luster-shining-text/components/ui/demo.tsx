@@ -1,4 +1,4 @@
-import { ShiningText } from "@/components/ui/shining-text"
+import { ShiningText } from "./shining-text"
 
 const Demo = () => {
     return (

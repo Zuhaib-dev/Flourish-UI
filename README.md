@@ -3,7 +3,7 @@
   <p align="center">
     <strong>A premium, highly interactive UI component library crafted for modern web applications.</strong>
     <br />
-    An artisanal collection of 61+ high-fidelity components and design experiments built with React, Next.js, WebGL, Framer Motion, and Tailwind CSS.
+    An artisanal collection of 65+ high-fidelity components and design experiments built with React, Next.js, WebGL, Framer Motion, and Tailwind CSS.
   </p>
   
   <p align="center">
@@ -11,7 +11,7 @@
     <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" /></a>
     <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" /></a>
     <a href="https://www.framer.com/motion/"><img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" /></a>
-    <a href="https://flourish-ui.vercel.app"><img src="https://img.shields.io/badge/61_Live_Components-flourish--ui-00a2ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Components" /></a>
+    <a href="https://flourish-ui.vercel.app"><img src="https://img.shields.io/badge/65_Live_Components-flourish--ui-00a2ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Components" /></a>
   </p>
   
   <p align="center">
@@ -32,7 +32,7 @@
 ## 🆕 Recently added components
 
 ### 🎵 [Ditherwave Music Player](./ditherwave-music-player)
-An interactive WebGL Bayer-dithered React music player with live 24-band spectrum equalizer dots, morphing play/pause controls, and squircle framing. This standalone project is not in the website catalog yet.
+An interactive WebGL Bayer-dithered React music player with live 24-band spectrum equalizer dots, morphing play/pause controls, and squircle framing. Now listed in the website catalog with a live preview and shadcn registry source.
 
 <div align="center">
   <img src="./ditherwave-music-player/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Ditherwave Music Player card with Bayer-dithered artwork backdrop and dot spectrum progress bar" />
@@ -43,7 +43,7 @@ An interactive WebGL Bayer-dithered React music player with live 24-band spectru
 ---
 
 ### 🪐 [Kepler Belt Planet](./kepler-belt-planet)
-A monochrome stippled Three.js cratered planet with Keplerian orbiting asteroids, belt shadows, drag-and-throw rock physics, and shatterable hero typography. This standalone project is not in the website catalog yet.
+A monochrome stippled Three.js cratered planet with Keplerian orbiting asteroids, belt shadows, drag-and-throw rock physics, and shatterable hero typography. Now listed in the website catalog with a live preview and shadcn registry source.
 
 <div align="center">
   <img src="./kepler-belt-planet/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Kepler Belt Planet rendered in monochrome dithered stipple with a tilted orbiting asteroid ring" />
@@ -54,7 +54,7 @@ A monochrome stippled Three.js cratered planet with Keplerian orbiting asteroids
 ---
 
 ### ✨ [Luster Shining Text](./luster-shining-text)
-A minimalist React shining text component with a continuous specular gradient sweep built with Motion and Tailwind CSS for AI thinking states and loading indicators. This standalone project is not in the website catalog yet.
+A minimalist React shining text component with a continuous specular gradient sweep built with Motion and Tailwind CSS for AI thinking states and loading indicators. Now listed in the website catalog with a live preview and shadcn registry source.
 
 <div align="center">
   <img src="./luster-shining-text/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Luster Shining Text rendering a specular gradient sweep across status text on a dark canvas" />
@@ -65,7 +65,7 @@ A minimalist React shining text component with a continuous specular gradient sw
 ---
 
 ### 🪐 [Orbit Prompt Dock](./orbit-prompt-dock)
-A responsive AI chat composer with prompt modes, image attachments, drag-and-drop, paste support, and keyboard-friendly submission. This standalone project is not in the website catalog yet.
+A responsive AI chat composer with prompt modes, image attachments, drag-and-drop, paste support, and keyboard-friendly submission. Now listed in the website catalog with a live preview and shadcn registry source.
 
 <div align="center">
   <img src="./orbit-prompt-dock/public/Preview.png" width="100%" style="border-radius: 12px; margin-top: 8px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.12);" alt="Orbit Prompt Dock centered on a soft pastel gradient with image attachment and prompt mode actions" />
@@ -153,7 +153,7 @@ An editorial loading sequence that unfolds seven photographs through a fan, rota
 ---
 
 <details>
-  <summary><b>📚 Quick Component Directory (All 61 Components)</b> — <i>Click to expand</i></summary>
+  <summary><b>📚 Quick Component Directory (All 65 Components)</b> — <i>Click to expand</i></summary>
   <br />
 
 | # | Component | Preview | Source Code |
@@ -219,6 +219,10 @@ An editorial loading sequence that unfolds seven photographs through a fan, rota
 | 59 | 🏡 **[House Savings Goal Card](https://flourish-ui.vercel.app/components/house-savings-goal-card)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/house-savings-goal-card) | [📁 Code](./house-savings-goal-card) |
 | 60 | 🌌 **[Genesis Onboarding Card](https://flourish-ui.vercel.app/components/genesis-onboarding-card)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/genesis-onboarding-card) | [📁 Code](./genesis-onboarding-card) |
 | 61 | 🎨 **[Design with Soul](https://flourish-ui.vercel.app/components/design-with-soul)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/design-with-soul) | [📁 Code](./design-with-soul) |
+| 62 | 🎵 **[Ditherwave Music Player](https://flourish-ui.vercel.app/components/ditherwave-music-player)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/ditherwave-music-player) | [📁 Code](./ditherwave-music-player) |
+| 63 | 🪐 **[Kepler Belt Planet](https://flourish-ui.vercel.app/components/kepler-belt-planet)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/kepler-belt-planet) | [📁 Code](./kepler-belt-planet) |
+| 64 | ✨ **[Luster Shining Text](https://flourish-ui.vercel.app/components/luster-shining-text)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/luster-shining-text) | [📁 Code](./luster-shining-text) |
+| 65 | 🪐 **[Orbit Prompt Dock](https://flourish-ui.vercel.app/components/orbit-prompt-dock)** | [🔗 Live Demo](https://flourish-ui.vercel.app/components/orbit-prompt-dock) | [📁 Code](./orbit-prompt-dock) |
 </details>
 
 ---

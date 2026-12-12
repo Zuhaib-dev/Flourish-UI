@@ -42,6 +42,15 @@ export const metadata: Metadata = {
 
 const releases = [
   {
+    date: 'December 12, 2026',
+    tag: 'FOUR NEW COMPONENTS',
+    icon: <Sparkles size={15} />,
+    title: 'Ditherwave, Kepler Belt, Luster, and Orbit Prompt Dock',
+    body: 'The catalog now includes Ditherwave Music Player, a dithered WebGL audio player; Kepler Belt Planet, an interactive Three.js planet and asteroid belt; Luster Shining Text, an animated loading shimmer; and Orbit Prompt Dock, a prompt composer with mode switching and image attachments. Each addition has a live preview, compressed catalog image, component detail page, source API, and shadcn registry entry.',
+    tags: ['audio', 'webgl', 'threejs', 'motion', 'prompt composer', 'registry'],
+    accent: '#5a6e4a',
+  },
+  {
     date: 'October 30, 2026',
     tag: 'NEW COMPONENTS',
     icon: <Sparkles size={15} />,

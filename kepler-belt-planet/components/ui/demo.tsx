@@ -1,6 +1,6 @@
 "use client"
 
-import AsteroidBeltPlanet from "@/components/ui/asteroid-belt-planet"
+import AsteroidBeltPlanet from "./asteroid-belt-planet"
 
 export default function Demo() {
   return (

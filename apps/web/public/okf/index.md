@@ -4,7 +4,7 @@ title: Flourish UI — Open Knowledge Format Bundle
 description: Complete conceptual graph and documentation bundle for Flourish UI component library.
 resource: https://flourish-ui.vercel.app/okf/index.md
 tags: [okf, knowledge-bundle, flourish-ui, ai-seo]
-timestamp: 2026-10-15
+timestamp: 2026-12-12
 ---
 
 # Flourish UI — Open Knowledge Format (OKF) Bundle
@@ -16,4 +16,4 @@ Welcome to the agent-readable Open Knowledge Format bundle for Flourish UI. This
 - [Pricing & Commercial Terms](pricing.md): $0 community open-source tier under MIT license and enterprise engineering services.
 - [shadcn Registry Integration](shadcn-registry.md): How CLI installations, zero-lock-in components, and registry schema work.
 - [WebMCP Browser Agent Protocol](webmcp.md): Dynamic browser agent tools exposed via `document.modelContext`.
-- [Component Directory & Taxonomy](component-catalog.md): Complete list of all 61 components and 6 design categories.
+- [Component Directory & Taxonomy](component-catalog.md): Complete list of all 65 components and 6 design categories.

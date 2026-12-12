@@ -1,15 +1,15 @@
 --- 
 type: ItemList
 title: Flourish UI Component Directory & Taxonomy
-description: Categorized directory of all 61 interactive React components in Flourish UI.
+description: Categorized directory of all 65 interactive React components in Flourish UI.
 resource: https://flourish-ui.vercel.app/components
 tags: [catalog, components, taxonomy, directory]
-timestamp: 2026-10-24
+timestamp: 2026-12-12
 ---
 
 # Flourish UI Component Catalog
 
-Flourish UI categorizes its 61 components into 6 distinct design aesthetics:
+Flourish UI categorizes its 65 components into 6 distinct design aesthetics:
 
 ## Shaders & WebGL
 
@@ -400,3 +400,42 @@ Flourish UI categorizes its 61 components into 6 distinct design aesthetics:
 - [Pricing & Licensing](pricing.md)
 - [shadcn Registry Guide](shadcn-registry.md)
 - [WebMCP Protocol](webmcp.md)
+
+
+## New Components
+
+### Ditherwave Music Player (`ditherwave-music-player`)
+- **Category**: Shaders & WebGL
+- **Description**: A React music player with a Bayer-dithered WebGL surface, animated spectrum dots, and morphing playback controls.
+- **URL**: https://flourish-ui.vercel.app/components/ditherwave-music-player
+- **Preview**: https://flourish-ui.vercel.app/previews/ditherwave-music-player.webp
+- **Install**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/ditherwave-music-player.json`
+- **Source Code**: https://flourish-ui.vercel.app/api/components/ditherwave-music-player/source
+- **Dependencies**: `motion`
+
+### Kepler Belt Planet (`kepler-belt-planet`)
+- **Category**: Shaders & WebGL
+- **Description**: A Three.js planet visual with a cratered surface and a tilted asteroid belt that responds to pointer drag and motion preferences.
+- **URL**: https://flourish-ui.vercel.app/components/kepler-belt-planet
+- **Preview**: https://flourish-ui.vercel.app/previews/kepler-belt-planet.webp
+- **Install**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/kepler-belt-planet.json`
+- **Source Code**: https://flourish-ui.vercel.app/api/components/kepler-belt-planet/source
+- **Dependencies**: `three`
+
+### Luster Shining Text (`luster-shining-text`)
+- **Category**: Motion & Physics
+- **Description**: A lightweight animated text shimmer for loading, thinking, and other in-progress interface states.
+- **URL**: https://flourish-ui.vercel.app/components/luster-shining-text
+- **Preview**: https://flourish-ui.vercel.app/previews/luster-shining-text.webp
+- **Install**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/luster-shining-text.json`
+- **Source Code**: https://flourish-ui.vercel.app/api/components/luster-shining-text/source
+- **Dependencies**: `motion`
+
+### Orbit Prompt Dock (`orbit-prompt-dock`)
+- **Category**: Interactive Surfaces
+- **Description**: An interactive prompt composer with Search, Think, and Canvas modes, image attachments, and a compact dock layout.
+- **URL**: https://flourish-ui.vercel.app/components/orbit-prompt-dock
+- **Preview**: https://flourish-ui.vercel.app/previews/orbit-prompt-dock.webp
+- **Install**: `pnpm dlx shadcn@latest add https://flourish-ui.vercel.app/r/orbit-prompt-dock.json`
+- **Source Code**: https://flourish-ui.vercel.app/api/components/orbit-prompt-dock/source
+- **Dependencies**: `@radix-ui/react-dialog`, `framer-motion`, `lucide-react`

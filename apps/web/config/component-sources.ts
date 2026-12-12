@@ -1,4 +1,8 @@
 const sourceLoaders: Record<string, () => Promise<{ default: string }>> = {
+  "ditherwave-music-player": () => import("./component-sources/ditherwave-music-player"),
+  "kepler-belt-planet": () => import("./component-sources/kepler-belt-planet"),
+  "luster-shining-text": () => import("./component-sources/luster-shining-text"),
+  "orbit-prompt-dock": () => import("./component-sources/orbit-prompt-dock"),
   "fuzzfall-footer": () => import("./component-sources/fuzzfall-footer"),
   "guideline-fan-preloader": () => import("./component-sources/guideline-fan-preloader"),
   "glyphwave-scramble": () => import("./component-sources/glyphwave-scramble"),
