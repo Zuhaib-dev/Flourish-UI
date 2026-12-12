@@ -9,7 +9,7 @@ export default function Demo() {
     <div className="relative w-full">
       <AsteroidBeltPlanet height="min(100svh, 900px)">
         <div className="pointer-events-none absolute bottom-0 left-0 p-6 sm:p-10">
-          <p data-shatter className="w-fit font-mono text-[11px] uppercase tracking-[0.3em] opacity-55">Kedhareswer Naidu</p>
+          <p data-shatter className="w-fit font-mono text-[11px] uppercase tracking-[0.3em] opacity-55">Zuhaib Rashid</p>
           <h1 data-shatter className="mt-3 w-fit max-w-[15ch] font-mono text-3xl font-light leading-[1.08] tracking-tight sm:text-5xl">
             Interfaces with their own gravity.
           </h1>
