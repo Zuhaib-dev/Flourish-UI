@@ -766,8 +766,10 @@ button { cursor: pointer; }
   .catalog-intro-copy > p { font-size: 11px; }
   .catalog-summary { gap: 19px; }
   .catalog-toolbar { align-items: start; flex-direction: column; }
-  .catalog-controls { width: 100%; }
-  .catalog-search { width: auto; flex: 1; }
+  .catalog-controls { display: grid; width: 100%; min-width: 0; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; }
+  .catalog-search { grid-column: 1 / -1; width: 100%; min-width: 0; }
+  .catalog-sort { display: flex; min-width: 0; align-items: center; gap: 6px; }
+  .catalog-sort select { width: 100%; min-width: 0; max-width: 100%; padding: 0; font-size: 9px; }
   .catalog-category-row { gap: 8px; flex-direction: column; }
   .category-label { margin: 0; }
   .catalog-categories { gap: 4px; }
